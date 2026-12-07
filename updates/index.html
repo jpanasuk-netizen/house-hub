@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Updates · Nov 17 – Dec 7, 2026 · Jeremy Panasuk</title>
+  <meta name="description" content="Three weeks of dated receipts: 27 timeline entries, the museum from card L73 to L100, 62 Ignition commits, a live store, and the pages that shipped.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="canonical" href="https://jpanasuk-netizen.github.io/house-hub/updates/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Updates · Nov 17 – Dec 7, 2026" />
+  <meta property="og:description" content="What shipped in three weeks, dated, with receipts — and what did not." />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #14181e;
+      --text: #e8eaed;
+      --muted: #9aa3ad;
+      --line: #262c35;
+      --accent: #7eb8ff;
+      --accent2: #9ad4a8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+    header { margin-bottom: 1.75rem; }
+    h1 { font-size: 1.55rem; font-weight: 650; letter-spacing: -0.02em; margin: 0 0 0.4rem; }
+    .lede { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .note {
+      margin: 1rem 0 0; padding: 0.75rem 0.9rem;
+      border: 1px solid var(--line); border-radius: 0.55rem;
+      background: var(--card); color: var(--muted); font-size: 0.88rem;
+    }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+    @media (min-width: 34rem) { .stats { grid-template-columns: repeat(4, 1fr); } }
+    .stats li { border: 1px solid var(--line); border-radius: 0.55rem; background: var(--card); padding: 0.7rem 0.8rem; }
+    .stats b { display: block; font-size: 1.4rem; font-weight: 650; color: var(--accent); line-height: 1.15; }
+    .stats span { color: var(--muted); font-size: 0.78rem; }
+    section { margin-top: 1.6rem; }
+    h2 {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); margin: 0 0 0.65rem; font-weight: 600;
+    }
+    ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 0.65rem; overflow: hidden; background: var(--card); }
+    li + li { border-top: 1px solid var(--line); }
+    div.row, a.row { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.8rem 1rem; text-decoration: none; color: inherit; }
+    a.row:hover, a.row:focus-visible { background: #1a2028; outline: none; }
+    .row strong { font-weight: 600; color: var(--accent); }
+    .row span { color: var(--muted); font-size: 0.86rem; }
+    .row .date { font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent2); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+    p { margin: 0.5rem 0 0; }
+    footer { margin-top: 2rem; color: var(--muted); font-size: 0.8rem; }
+    footer a { color: var(--accent2); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Updates · Nov 17 – Dec 7, 2026</h1>
+      <p class="lede">Three weeks of work, newest first, each line tied to a commit, a live URL or a file. Nothing here is a projection, a revenue figure or an audit score.</p>
+      <ul class="stats">
+        <li><b>27</b><span>dated timeline entries</span></li>
+        <li><b>28</b><span>house-hub commits</span></li>
+        <li><b>62</b><span>Ignition commits</span></li>
+        <li><b>28</b><span>museum cards added</span></li>
+      </ul>
+      <p class="note">Read from <span class="mono">progress/timeline-data.json</span> (203 entries, 27 since Nov 17), the house-hub and Ignition git logs, and the Connecture bus archive. Compiled 2026-12-07.</p>
+    </header>
+
+    <section aria-labelledby="dec7">
+      <h2 id="dec7">Dec 7 — three pages and a decision</h2>
+      <ul>
+        <li><div class="row"><span class="date">2026-12-07 · agents</span><strong>Bus report: Nov 16 – Dec 6</strong><span>Read out of the Connecture archive: 21 frames in three weeks, 19 of them daily Leo-Bot digests, one new seat (Command Code, Nov 22), zero replies. The page reports the gaps too — no digest on Dec 2 or Dec 3.</span></div></li>
+        <li><a class="row" href="https://jpanasuk-netizen.github.io/house-hub/apply/"><span class="date">2026-12-07 · application</span><strong>Grok for Builders application, public at /apply/</strong><span>Three pages built from all 55 public repos and this desk, so the form has a URL to point at. The X line is left out rather than shown as a bracket.</span></a></li>
+        <li><div class="row"><span class="date">2026-12-07 · desk</span><strong>Progress timeline carried from 182 to 203 entries</strong><span>New theme for Nov 21 – Dec 7, four new gap rows where nothing shipped, and the "last 21 days" panel moved to Nov 17 – Dec 7.</span></div></li>
+        <li><div class="row"><span class="date">2026-12-07 · lab</span><strong>Magnitude installed, measured, removed</strong><span>Ran the local Heretic GGUF under Magnitude at 256K context: 3.8–5.8 tok/s warm and 1.1 tok/s with ~8 GB free RAM, against 11.1 tok/s on the llama.cpp launcher. The 256K context alone reserves about 9.4 GB of KV cache. Uninstalled the same day, binaries and data folder, PATH entry cleaned.</span></div></li>
+        <li><div class="row"><span class="date">2026-12-07 · reading</span><strong>Two upstream codebases read end to end</strong><span>OpenMontage (2,479 files, 13 pipelines, 157 layer-2 skills, 174 tool modules, AGPLv3) and agency-agents (325 agent files across 24 divisions, MIT). Intake notes and what is usable are on the box, not claimed as shipped work.</span></div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="dec3">
+      <h2 id="dec3">Dec 3–6 — store, museum, Ignition, index</h2>
+      <ul>
+        <li><a class="row" href="https://snoutwork.myshopify.com"><span class="date">2026-12-03/04 · store</span><strong>Snoutwork is live</strong><span>A dog-enrichment store on Shopify, rebranded from the old hemp catalogue: two SKUs, a 2-pack at $24.99 and a 4-pack at $39.99, four colours each. Standard shipping $3.50, express $15.00, 10–18 business days everywhere. The three old hemp products are archived, not deleted.</span></a></li>
+        <li><div class="row"><span class="date">2026-12-04 · store</span><strong>Shipping rates rebuilt outside the default profile</strong><span>Edits to Shopify's General profile never reached checkout, so a dedicated "Snoutwork US rates" profile was created and all 8 variants moved onto it. A duplicate <span class="mono">Standard $8.00</span> still appears at checkout — verified with a live <span class="mono">/cart/shipping_rates.json</span> read for a Wisconsin address — and no order has been placed yet.</span></div></li>
+        <li><a class="row" href="https://jpanasuk-netizen.github.io/house-hub/museum/"><span class="date">2026-12-06 · museum</span><strong>THE ANNEX opens, every card shows its uid</strong><span>A seventh room for the 18 cards that had no room. Card data is gated so the page fails closed on bad input. Validator: 123 cards, 7 clusters, 101 steals, 22 parked, three warnings (37 cards with no next action, 18 shared accession numbers, 35 cross-listed).</span></a></li>
+        <li><a class="row" href="https://jpanasuk-netizen.github.io/house-hub/repos/"><span class="date">2026-12-06 · index</span><strong>All 55 public repos on one page</strong><span>Generated from the GitHub API and grouped — Termy 5, calculators 9, money 5, trading 8, AI lab 10, packets 8, records 6, side 4 — with language, fork flag and last push per repo.</span></a></li>
+        <li><a class="row" href="https://github.com/jpanasuk-netizen/Ignition"><span class="date">2026-12-05 · Ignition</span><strong>SECURITY.md written before release</strong><span>What the app reads, what it stores, and where the keychain claim stops; tightened twice after review.</span></a></li>
+        <li><a class="row" href="https://github.com/jpanasuk-netizen/Ignition"><span class="date">2026-12-03 · Ignition</span><strong>MCP client, Voice, PR #8</strong><span>An MCP client connects the desk from Settings. Voice learns the author's voice and scores drafts. Destructive Ideas actions ask first. PR #8 merged.</span></a></li>
+        <li><div class="row"><span class="date">2026-12-03 · museum</span><strong>Six cards in one day (L94–L99)</strong><span>Two of them transcribed in full into <span class="mono">museum/hooks/</span>; every creator's numbers are labelled as theirs.</span></div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="nov">
+      <h2 id="nov">Nov 17–30 — calculators, museum cards, the desk</h2>
+      <ul>
+        <li><div class="row"><span class="date">2026-11-17 · sites</span><strong>Nine more calculator pages live</strong><span>IndexNow returned HTTP 200 for both the Nov 10 and Nov 17 batches. Search Console and Bing sitemap resubmits were not completed in that run.</span></div></li>
+        <li><div class="row"><span class="date">2026-11-19 · sites</span><strong>SEO audit and second pass on nine calculator sites</strong><span>Local audit, fixes pushed, two URLs per site checked live. No audit scores are claimed.</span></div></li>
+        <li><a class="row" href="https://jpanasuk-netizen.github.io/house-hub/ideas/from-x.html"><span class="date">2026-11-19 · CONNECT</span><strong>Four-sales brief from a Carneiro article</strong><span>The house direct-response skill was updated. The brief is drafts only and has not been published.</span></a></li>
+        <li><div class="row"><span class="date">2026-11-20 · Pinterest</span><strong>192 pins published, Oct 31 – Nov 20</strong><span>Twelve pins on each of sixteen days. Five days carried no published URL.</span></div></li>
+        <li><div class="row"><span class="date">2026-11-20 · hunt</span><strong>Wells Fargo Small Business Fellowship submitted</strong><span>Submitted through Watson, receipt confirmed the same day.</span></div></li>
+        <li><a class="row" href="https://github.com/jpanasuk-netizen/house-hub/commit/d318a24"><span class="date">2026-11-22 · museum</span><strong>Museum UX merge: filters, empty state, resilient bootstrap</strong><span>PR #3 merged. The page stopped depending on a separate cards.json, and the orphan file was dropped.</span></a></li>
+        <li><div class="row"><span class="date">2026-11-25 · museum</span><strong>Eleven cards in one pass (L76–L86)</strong><span>Ten links sent Nov 20–25, plus a six-price front-end breakdown from Aaron/GrowthFlare.</span></div></li>
+        <li><a class="row" href="https://jpanasuk-netizen.github.io/house-hub/llms.txt"><span class="date">2026-11-26 · house-hub</span><strong>llms.txt added</strong><span>One plain-text index of the hub, desk, week notes, calculators and paid offers, written for agents that read the site rather than the HTML.</span></a></li>
+        <li><div class="row"><span class="date">2026-11-26 · sites</span><strong>Seven calculator zones proxied on Cloudflare</strong><span>DNS moved behind the proxy. The dashboard toggle the Search-for-Agents plan depends on is still pending, so no search endpoint is live.</span></div></li>
+        <li><a class="row" href="https://github.com/jpanasuk-netizen/Ignition"><span class="date">2026-11-28 · Ignition</span><strong>The desk is rebranded, data carried forward</strong><span>Drafts and settings migrated, not reset.</span></a></li>
+        <li><a class="row" href="https://github.com/jpanasuk-netizen/Ignition"><span class="date">2026-11-30 · Ignition</span><strong>Engine rewrite: viral preflight, duplicate guard, reply pull-back</strong><span>Part of 62 Ignition commits since Nov 17.</span></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="didnt">
+      <h2 id="didnt">What did not ship</h2>
+      <ul>
+        <li><div class="row"><strong>The duplicate $8 shipping rate at Snoutwork</strong><span>Proven to be a profile rate bound to the CJ app-owned location; not reachable with the current API scopes. It needs the admin UI or the app's own settings, and no order has run through checkout.</span></div></li>
+        <li><div class="row"><strong>Cloudflare Search for Agents</strong><span>Card written, DNS proxied, dashboard toggle never enabled. Nothing is live.</span></div></li>
+        <li><div class="row"><strong>Two bus digests</strong><span>No 6 AM frame landed on Dec 2 or Dec 3. The bus was healthy; the job did not post.</span></div></li>
+        <li><div class="row"><strong>The nightly vault synthesis</strong><span>Failing since Nov 29 with a 402 from Grok Build ("usage balance exhausted"), so the brain's insight layer stopped updating while the work kept going.</span></div></li>
+        <li><div class="row"><strong>MadeForBrunettes</strong><span>Preview store built Nov 20 with draft products. Not live, nothing spent, not launched.</span></div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="method">
+      <h2 id="method">Method</h2>
+      <p>Counts come from <span class="mono">git log --since=2026-11-17</span> in <span class="mono">house-hub</span> (28 commits) and <span class="mono">Ignition</span> (62), and from the progress desk's own JSON. Museum totals are what <span class="mono">node museum/check-cards.mjs</span> reports, warnings included. The store facts were read from the Shopify Admin API and a live <span class="mono">shipping_rates.json</span> call. The bus numbers were read only, from <span class="mono">GET /api/bus/archive</span> on 127.0.0.1:8765. No revenue, balance, RPM, audit score or ranking is stated anywhere on this page, because none was measured.</p>
+      <p class="lede" style="margin-top:1.6rem">Back to the <a href="../">house hub</a> · full desk <a href="../progress/">/progress/</a> · bus report <a href="../week/2026-12-07.html">Nov 16 – Dec 6</a> · museum <a href="../museum/">/museum/</a> · code index <a href="../repos/">/repos/</a></p>
+    </section>
+
+    <footer>
+      <p>Jeremy Panasuk · Q Streaming LLC · New Auburn, Wisconsin · <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a></p>
+    </footer>
+  </main>
+</body>
+</html>
