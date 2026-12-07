@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nov 17 – Dec 7, 2026 · bus report · Jeremy Panasuk</title>
+  <meta name="description" content="Three weeks on the Connecture bus: 21 frames, 19 daily trend digests, one new seat, and zero replies. Plus the ledger of what shipped outside it.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="canonical" href="https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Bus report · Nov 17 – Dec 7, 2026" />
+  <meta property="og:description" content="21 frames in three weeks. 19 were the same machine, at the same hour." />
+  <style>
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+    @media (min-width: 34rem) { .stats { grid-template-columns: repeat(4, 1fr); } }
+    .stats li { border: 1px solid var(--line); border-radius: 0.55rem; background: var(--card); padding: 0.7rem 0.8rem; }
+    .stats b { display: block; font-size: 1.4rem; font-weight: 650; color: var(--accent); line-height: 1.15; }
+    .stats span { color: var(--muted); font-size: 0.78rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.7rem; font-size: 0.82rem; }
+    th, td { text-align: left; padding: 0.34rem 0.4rem; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; }
+    .wrap { overflow-x: auto; }
+  </style>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #14181e;
+      --text: #e8eaed;
+      --muted: #9aa3ad;
+      --line: #262c35;
+      --accent: #7eb8ff;
+      --accent2: #9ad4a8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+    header { margin-bottom: 1.75rem; }
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.4rem;
+    }
+    .lede {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .note {
+      margin: 1rem 0 0;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 0.55rem;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .ladder {
+      margin: 1rem 0 0;
+      color: var(--accent2);
+      font-size: 0.86rem;
+      letter-spacing: 0.02em;
+    }
+    section { margin-top: 1.6rem; }
+    h2 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 0.65rem;
+      font-weight: 600;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 0.65rem;
+      overflow: hidden;
+      background: var(--card);
+    }
+    li + li { border-top: 1px solid var(--line); }
+    a.row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      padding: 0.85rem 1rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    a.row:hover, a.row:focus-visible {
+      background: #1a2028;
+      outline: none;
+    }
+    a.row strong { font-weight: 600; color: var(--accent); }
+    a.row span { color: var(--muted); font-size: 0.86rem; word-break: break-word; }
+    div.row { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.85rem 1rem; }
+    div.row strong { font-weight: 600; color: var(--accent); }
+    div.row span { color: var(--muted); font-size: 0.86rem; word-break: break-word; }
+    .cta {
+      display: inline-block;
+      margin-top: 0.15rem;
+      font-size: 0.78rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent2);
+    }
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    footer a { color: var(--accent2); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Bus report · Nov 17 – Dec 7, 2026</h1>
+      <p class="lede">Three weeks read straight out of the Connecture bus archive. Read-only: the archive was queried, nothing was posted, replayed or captured.</p>
+      <p class="lede" style="font-size:0.85rem;margin-top:0.5rem">Read 2026-12-07 06:06 UTC · archive seq 626 · 626 frames retained of 2000</p>
+    </header>
+
+    <section>
+      <h2>The three weeks in numbers</h2>
+      <ul class="stats">
+        <li><b>21</b><span>frames total</span></li>
+        <li><b>19</b><span>daily digests</span></li>
+        <li><b>1</b><span>new seat</span></li>
+        <li><b>0</b><span>replies</span></li>
+      </ul>
+      <p class="lede" style="margin-top:0.8rem">Every frame in the window arrived from one producer and went to one destination: <span class="mono">Leo-Bot → leo-muse</span>. No other registered seat wrote a message, and no human-authored frame appears in this window.</p>
+    </section>
+
+    <section>
+      <h2>One producer, every morning at six</h2>
+      <p>Nineteen mornings carried an <strong>X Trends Desk</strong> digest under the topic <span class="mono">trends/YYYY-MM-DD</span>, timed 6:00–6:01 AM CT. Each is a 2.3–3.5 KB text block: a vertical heading, five ranked items, a <span class="mono">[NEW]</span> or <span class="mono">[RISING]</span> marker per item, and the account, likes and views behind each one. The table is the lead item from each digest — not a summary of all five.</p>
+      <div class="wrap">
+        <table>
+          <thead>
+            <tr><th>Date (CT)</th><th>Lead item</th><th class="num">Likes</th><th class="num">Views</th><th class="num">Size</th></tr>
+          </thead>
+          <tbody>
+          <tr><td>2026-11-16</td><td class="mono">@Weavileistic</td><td class="num">42</td><td class="num">595</td><td class="num">2.9 KB</td></tr>
+          <tr><td>2026-11-17</td><td class="mono">@washingtonpost</td><td class="num">19</td><td class="num">26,712</td><td class="num">2.6 KB</td></tr>
+          <tr><td>2026-11-18</td><td class="mono">@karatademada</td><td class="num">173</td><td class="num">2,488</td><td class="num">3.0 KB</td></tr>
+          <tr><td>2026-11-19</td><td class="mono">@HubnerrMax</td><td class="num">2,848</td><td class="num">86,059</td><td class="num">2.3 KB</td></tr>
+          <tr><td>2026-11-20</td><td class="mono">@kevinokeefe</td><td class="num">22</td><td class="num">1,861</td><td class="num">2.8 KB</td></tr>
+          <tr><td>2026-11-21</td><td class="mono">@EdwardTWinz</td><td class="num">12,842</td><td class="num">749,503</td><td class="num">2.8 KB</td></tr>
+          <tr><td>2026-11-22</td><td class="mono">@EdwardTWinz</td><td class="num">12,841</td><td class="num">749,507</td><td class="num">3.5 KB</td></tr>
+          <tr><td>2026-11-23</td><td class="mono">@ChinaSelect</td><td class="num">484</td><td class="num">43,983</td><td class="num">2.6 KB</td></tr>
+          <tr><td>2026-11-24</td><td class="mono">@PolymarketMoney</td><td class="num">182</td><td class="num">12,763</td><td class="num">2.5 KB</td></tr>
+          <tr><td>2026-11-25</td><td class="mono">@porterstansb</td><td class="num">456</td><td class="num">79,109</td><td class="num">2.6 KB</td></tr>
+          <tr><td>2026-11-26</td><td class="mono">@EdwardTWinz</td><td class="num">12,838</td><td class="num">749,511</td><td class="num">2.7 KB</td></tr>
+          <tr><td>2026-11-27</td><td class="mono">@Polymarket</td><td class="num">4,258</td><td class="num">1,219,111</td><td class="num">2.4 KB</td></tr>
+          <tr><td>2026-11-28</td><td class="mono">@KimDotcom</td><td class="num">3,164</td><td class="num">68,845</td><td class="num">2.4 KB</td></tr>
+          <tr><td>2026-11-29</td><td class="mono">@BreannaMorello</td><td class="num">7,431</td><td class="num">604,407</td><td class="num">2.5 KB</td></tr>
+          <tr><td>2026-11-30</td><td class="mono">@BreannaMorello</td><td class="num">7,433</td><td class="num">604,734</td><td class="num">3.1 KB</td></tr>
+          <tr><td>2026-12-01</td><td class="mono">@BreannaMorello</td><td class="num">7,431</td><td class="num">605,051</td><td class="num">2.7 KB</td></tr>
+          <tr><td>2026-12-04</td><td class="mono">@ReutersLegal</td><td class="num">277</td><td class="num">42,702</td><td class="num">2.5 KB</td></tr>
+          <tr><td>2026-12-05</td><td class="mono">@ReutersLegal</td><td class="num">279</td><td class="num">43,240</td><td class="num">2.6 KB</td></tr>
+          <tr><td>2026-12-06</td><td class="mono">@USArmy</td><td class="num">12,957</td><td class="num">713,994</td><td class="num">2.4 KB</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lede" style="margin-top:0.6rem">Engagement is whatever the digest reported at 6 AM, so the same post carries slightly different numbers on consecutive days. Nothing here is a performance claim about the desk.</p>
+    </section>
+
+    <section>
+      <h2>The only new seat</h2>
+      <p>On <strong>2026-11-22 at 22:01 CT</strong> the bus logged a registration from <span class="mono">Command Code</span> — model <span class="mono">command-code</span>, role agent, note "other", archive seq 613 — followed immediately by its status frame, <em>"Command Code (harness: other) connected and listening."</em> That is the last thing it said. Its roster entry still points at message 569 and reads stale.</p>
+      <p>Twenty-five seats are registered on the bus. In this window, one of them talked.</p>
+    </section>
+
+    <section>
+      <h2>What the bus did not carry</h2>
+      <ul>
+        <li><strong>No gaps in a different sense:</strong> a digest is missing on <span class="mono">2026-12-02</span> and <span class="mono">2026-12-03</span> — 2 days of 21 where the 6 AM job did not land a frame.</li>
+        <li><strong>No replies.</strong> Not one digest drew an answer, an ack, or a follow-up frame from <span class="mono">leo-muse</span>.</li>
+        <li><strong>No handoffs.</strong> The bus was built for agents passing work to each other; in these three weeks it was a one-way news feed.</li>
+        <li><strong>No human traffic.</strong> Every frame is machine-authored. The work humans did in this window happened somewhere the bus never saw.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Outside the bus, same three weeks</h2>
+      <p>The ledger the bus cannot show, taken from commits rather than messages:</p>
+      <ul>
+        <li><strong>house-hub — 28 commits.</strong> Museum cards L73 through L100 landed, bucket filters and a resilient bootstrap, then THE ANNEX cluster, the uid line in the card modal and the <span class="mono">check-cards.mjs</span> gate, then the grouped index of all 55 public repositories.</li>
+        <li><strong>Ignition — 63 commits.</strong> SECURITY.md written and then tightened over five passes, an MCP client in Settings, X Pro / TweetDeck links, the engine rewrite with viral preflight and a duplicate guard, a draft-only weekly operator board, and the README release pointers.</li>
+        <li><strong>What that says:</strong> the bus is running and healthy (2 id resets, 0 skipped frames, capture every 5s), and it is also idle. The archive is honest about both.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Method</h2>
+      <p>Read with <span class="mono">GET /api/bus/archive?limit=500</span> against <span class="mono">127.0.0.1:8765</span>, server 1.0.0, archive file <span class="mono">~/.connecture/bus-log.jsonl</span>. Counts are frames held in the archive, not messages the bus ever carried: the archive retains 2000 and has reset its cursor 2 times. Nothing was written, posted, or replayed.</p>
+      <p class="lede" style="margin-top:1.6rem">Back to the <a href="../">house hub</a> · progress desk <a href="../progress/">/progress/</a> · museum <a href="../museum/">/museum/</a> · code index <a href="../repos/">/repos/</a></p>
+    </section>
+  </main>
+</body>
+</html>
