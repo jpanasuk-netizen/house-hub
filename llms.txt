@@ -5,6 +5,7 @@
 - Progress: [https://jpanasuk-netizen.github.io/house-hub/progress/](https://jpanasuk-netizen.github.io/house-hub/progress/)
 - Ideas from X: [https://jpanasuk-netizen.github.io/house-hub/ideas/from-x.html](https://jpanasuk-netizen.github.io/house-hub/ideas/from-x.html)
 - Code index: [https://jpanasuk-netizen.github.io/house-hub/repos/](https://jpanasuk-netizen.github.io/house-hub/repos/)
+- Grok for Builders application: [https://jpanasuk-netizen.github.io/house-hub/apply/](https://jpanasuk-netizen.github.io/house-hub/apply/)
 - Recent week notes: [week of 2026-11-13](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-13.html), [week of 2026-11-06](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-06.html)
 - Bus report Nov 17 – Dec 7: [https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html](https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html)
 

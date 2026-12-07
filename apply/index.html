@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grok for Builders — Application · Jeremy Panasuk</title>
+  <meta name="description" content="Three-page application for the Grok for Builders program: what Jeremy Panasuk has shipped, what he would build with Grok Build, Grok Bot and the Grok API, and every link in one place.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="canonical" href="https://jpanasuk-netizen.github.io/house-hub/apply/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://jpanasuk-netizen.github.io/house-hub/apply/" />
+  <meta property="og:title" content="Grok for Builders — Application · Jeremy Panasuk" />
+  <meta property="og:description" content="What I've shipped, what I'd build with Grok, and every link in one place." />
+  <meta name="twitter:card" content="summary" />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #14181e;
+      --text: #e8eaed;
+      --muted: #9aa3ad;
+      --line: #262c35;
+      --accent: #7eb8ff;
+      --accent2: #9ad4a8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+    header { margin-bottom: 1.75rem; }
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.4rem;
+    }
+    .lede {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    section { margin-top: 2rem; }
+    h2 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 0.85rem;
+      font-weight: 600;
+    }
+    p { margin: 0 0 0.9rem; }
+    a { color: var(--accent2); }
+    strong { font-weight: 600; color: var(--text); }
+    .links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 0.65rem;
+      overflow: hidden;
+      background: var(--card);
+    }
+    .links li {
+      padding: 0.7rem 0.9rem;
+      font-size: 0.9rem;
+      word-break: break-word;
+    }
+    .links li + li { border-top: 1px solid var(--line); }
+    .links span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .note {
+      margin: 1.5rem 0 0;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 0.55rem;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    footer a { color: var(--accent2); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Grok for Builders — Application</h1>
+      <p class="lede">Jeremy Panasuk · Q Streaming LLC · New Auburn, Wisconsin · December 2026</p>
+    </header>
+
+    <section aria-labelledby="page-1">
+      <h2 id="page-1">Page 1 — Who is applying</h2>
+      <p>I'm Jeremy Panasuk — a senior data and platform engineer with 15+ years of enterprise delivery (Informatica integration, Grid/HA, performance rescue work for Fortune 100 teams) who has spent the time since August 2024 building an independent local-AI lab and shipping small products in public. I run Q Streaming LLC out of New Auburn, Wisconsin. GitHub: <a href="https://github.com/jpanasuk-netizen">@jpanasuk-netizen</a> — 55 public repositories, 3 of them forks, and the forks are labelled.</p>
+
+      <p>Three things I've built recently:</p>
+
+      <p><strong>1. Ignition — a Rust desktop app with real release discipline.</strong> An eight-crate Rust workspace (<code>core</code>, <code>desktop_app</code>, <code>cli</code>, <code>pty</code>, <code>engine_ffi</code>, <code>wasm</code>, <code>x_core</code>, <code>x_cli</code>) built on the Termy terminal core: an X growth cockpit and Post Studio. About 640 Rust source files, roughly 380 of them carrying tests. From the <code>v1.0.0-rc.13</code> tag I've landed around 120 commits of my own — PTY and engine work, dependency hardening, a written <code>SECURITY.md</code>, and a 56-item roadmap driven to zero. Public source tree: <a href="https://github.com/jpanasuk-netizen/termy-x">termy-x</a>.</p>
+
+      <p><strong>2. A calculator network that has to survive Google.</strong> Eight live domains — <a href="https://generator-sizer.com/">generator-sizer.com</a>, <a href="https://solar-sizer.com/">solar-sizer.com</a>, <a href="https://battery-bank-sizer.com/">battery-bank-sizer.com</a>, <a href="https://welding-calculator.com/">welding-calculator.com</a>, <a href="https://hvac-load-calc.com/">hvac-load-calc.com</a>, <a href="https://trailertowcalc.com/">trailertowcalc.com</a>, <a href="https://chickencoopcalc.com/">chickencoopcalc.com</a>, <a href="https://aquarium-stocking.com/">aquarium-stocking.com</a> — plus a SwiftUI iPhone app on the same engine. Nineteen new pages shipped in two batches, with sitemaps, IndexNow receipts, and a read-only Search Console pull I published without inventing a single number. Alongside it: paid Shopify theme and Admin GraphQL work, and the $49 Shop Packs.</p>
+
+      <p><strong>3. Museum of Stolen Fire, and a progress desk that keeps me honest.</strong> The museum is 123 cards of builder and agent technique — hand-written, no framework, on GitHub Pages, gated by a dependency-free validator I wrote that fails on bad schema, duplicate IDs or unresolved links. The progress desk is 182 dated entries from July to November 2026, each tied to a commit, a live URL or a house log, including the parts that did not ship. It's the closest thing I have to a public engineering journal, and nobody asked me to build it.</p>
+    </section>
+
+    <section aria-labelledby="page-2">
+      <h2 id="page-2">Page 2 — What I'm building with Grok</h2>
+      <p>My thesis: the bottleneck for a solo builder is no longer writing code, it's <em>keeping the paperwork of the work</em> — the decisions, the release discipline, the parts that rot. That's what I'd use Ultra for.</p>
+
+      <p><strong>Grok Build on the Rust repo.</strong> Ignition is eight crates and a long tail of small, isolated jobs: PTY edge cases, Windows-only error paths, gaps in the <code>engine_ffi</code> test surface. That is the shape of work an agent working inside the repo does well, and exactly the work I currently defer.</p>
+
+      <p><strong>Grok Bot as the curator of the desk.</strong> The museum is a data problem wearing a website costume: 123 cards, 7 clusters, shared accession numbers, 37 cards with no defined next action, transcripts in a folder. I want a bot that reads the card JSON, proposes the missing <code>next</code> for each, flags cards that contradict each other, and drafts transcript-to-card passes — then I review and merge. The validator stays the gate; the bot proposes, never commits. Same pattern on the progress desk: reconcile this week's receipts against the timeline and draft the week note.</p>
+
+      <p><strong>Grok API in the paper desks.</strong> Three of my Kalshi BTC 15-minute repos ship deliberately disarmed: no strategy, no keys, paper only. The honest writeup of 181 samples at 0.0% is the most useful thing I've published about them. Grok API would do the nightly reconciliation — read the day's fills, summarise what the rules actually did, and flag where the paper log and the story disagree. No model gets order routing, ever.</p>
+
+      <p>What I'd write up while doing it: whether an agent-first workflow survives contact with a real Rust workspace, and where Grok Bot's multi-agent handoffs actually break. That write-up belongs in the museum, in public.</p>
+
+      <p class="note">I'm asking for Ultra to run Grok Build and Grok Bot against real repositories with real release discipline, not toy prompts. In return you get a public, honest record of what worked and what didn't — including the failures, which is the part most builder programs never hear about.</p>
+    </section>
+
+    <section aria-labelledby="page-3">
+      <h2 id="page-3">Page 3 — Links, and what you get back</h2>
+      <ul class="links">
+        <li><span>GitHub</span><a href="https://github.com/jpanasuk-netizen">github.com/jpanasuk-netizen</a></li>
+        <li><span>Ignition (Rust, X growth cockpit)</span><a href="https://github.com/jpanasuk-netizen/Ignition">github.com/jpanasuk-netizen/Ignition</a></li>
+        <li><span>termy-x (public source tree)</span><a href="https://github.com/jpanasuk-netizen/termy-x">github.com/jpanasuk-netizen/termy-x</a></li>
+        <li><span>Museum of Stolen Fire</span><a href="https://jpanasuk-netizen.github.io/house-hub/museum/">jpanasuk-netizen.github.io/house-hub/museum/</a></li>
+        <li><span>House hub</span><a href="https://jpanasuk-netizen.github.io/house-hub/">jpanasuk-netizen.github.io/house-hub/</a></li>
+        <li><span>Progress desk (182 entries)</span><a href="https://jpanasuk-netizen.github.io/house-hub/progress/">jpanasuk-netizen.github.io/house-hub/progress/</a></li>
+        <li><span>Code index (55 repos)</span><a href="https://jpanasuk-netizen.github.io/house-hub/repos/">jpanasuk-netizen.github.io/house-hub/repos/</a></li>
+        <li><span>Calculator network</span><a href="https://generator-sizer.com/">generator-sizer.com</a> · <a href="https://solar-sizer.com/">solar-sizer.com</a> · <a href="https://welding-calculator.com/">welding-calculator.com</a> · <a href="https://hvac-load-calc.com/">hvac-load-calc.com</a></li>
+        <li><span>Company</span><a href="https://qstreamingllc.com/">qstreamingllc.com</a> · <a href="https://shoppacks.net/">shoppacks.net</a></li>
+        <li><span>Email</span><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Application for Grok for Builders, announced 4 December 2026 · <a href="https://jpanasuk-netizen.github.io/house-hub/">back to the house hub</a></p>
+    </footer>
+  </main>
+</body>
+</html>
