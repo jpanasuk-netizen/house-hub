@@ -1895,5 +1895,197 @@
     "links": [],
     "evidence": "Watson confirmation, Nov 20; Nov 13–20 week rollup",
     "tool": "Grok Bot"
+  },
+  {
+    "date": "2026-11-22",
+    "title": "Museum UX merge: bucket filters, empty state, resilient bootstrap",
+    "summary": "Pull request #3 (museum-fixes-cc) merged into house-hub. Bucket filters and an empty state landed, the page stopped depending on a separate cards.json, and the orphan file was dropped.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/house-hub/commit/d318a24"
+    ],
+    "evidence": "house-hub d318a24 (merge of PR #3) and 5c94977"
+  },
+  {
+    "date": "2026-11-22",
+    "title": "Museum card L73: Bryan Ng, give the $997 away and own the implementation",
+    "summary": "First card added after the 72-card set. The steal line is the pricing shape: give the small ticket away and own the implementation. His numbers stay his numbers.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub d9375db"
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Museum cards L74–L75: Shahriar on content marketing, Manu Sisti's 9-to-5 asset playbook",
+    "summary": "Two cards added from links Jeremy sent: a world-class content-marketer breakdown and a nine-to-five asset playbook.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub 0d0a7de, f874d6a"
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Eleven museum cards in one pass (L76–L86)",
+    "summary": "L76–L85 came from ten links sent Nov 20–25: asaio87, CrowdReply/Ramp, Hridoy, Buzz/Dan Koe, Dulait, Ben Chan, Corey Ganim, Daniel Smidstrup, Pascio and Natia. L86 followed from Aaron/GrowthFlare's six front-end prices.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub af82d8e, 6a0f17b"
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Museum card L87: Cloudflare Search for Agents, a local plan only",
+    "summary": "Card written after reading Cloudflare's developer-search material: one search endpoint per domain. The plan stays local — nothing was enabled on any site.",
+    "category": "sites",
+    "links": [],
+    "evidence": "house-hub fd7110c"
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Seven calculator zones proxied on Cloudflare; dashboard toggle still pending",
+    "summary": "DNS for seven zones moved behind the Cloudflare proxy. The dashboard toggle the L87 plan depends on is still pending, so no search endpoint is live.",
+    "category": "sites",
+    "links": [],
+    "evidence": "house-hub 7f7f4d6 (L87 status update)"
+  },
+  {
+    "date": "2026-11-26",
+    "title": "llms.txt added to the house hub",
+    "summary": "One plain-text index of the hub, progress desk, week notes, calculators and paid offers, written for agents that read the site rather than the HTML.",
+    "category": "ship",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/llms.txt"
+    ],
+    "evidence": "house-hub 83c7f89"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Museum cards L88–L89: a16z on marketing, Hormozi on the first ten clients",
+    "summary": "Two cards added: an a16z marketing piece and Hormozi's first-ten-clients playbook.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub 26041b0"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Museum card L90: sab8a's X algorithm article, title only",
+    "summary": "The card records the source and the claim. The post body was not read, so the card does not restate rules it never saw.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub e479828"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Museum card L91: Shubh Agrawal on cold outreach",
+    "summary": "Card added from a cold-outreach breakdown, filed under MEDIA & CONTENT with the rest of the offer work.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub 5dd1a36"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Museum cards L92–L93: 100 viral tweet formats, and viral without luck",
+    "summary": "Stanley's 100-format list and Ryan's viral-without-luck roadmap, both filed as source material rather than house claims.",
+    "category": "media",
+    "links": [],
+    "evidence": "house-hub c6e92f2, d918b17"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Six museum cards in one day (L94–L99), two with full transcriptions",
+    "summary": "L94 MarketingMax newsletter lead-gen, L95 Ryan's 28 copywriter tips, L96 Brian Moran's one-product playbook, L97 Jake Coppen on virality as a skill, L98 volume's 500 hook formulas and L99 Kash's 50 YouTube title frames. The last two were transcribed in full into museum/hooks/, and every creator figure is labelled as theirs.",
+    "category": "media",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/museum/"
+    ],
+    "evidence": "house-hub 2b644b9, f899791, 65a6929, 7a6bb7f, 0376186, feecd75"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Ignition: the desk is rebranded, with the data carried forward",
+    "summary": "The Rust desktop desk took the Ignition name in the repo and in the app. Existing drafts and settings were migrated, not reset.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/Ignition"
+    ],
+    "evidence": "Ignition 72dfe7f4"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Ignition engine rewrite: viral preflight, duplicate guard, pulled replies",
+    "summary": "The engine was rewritten with a preflight check before a post goes out, a duplicate guard and reply pull-back. That is part of 62 Ignition commits since Nov 17, one of them still local.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/Ignition"
+    ],
+    "evidence": "Ignition 78da0830; git log --since=2026-11-17 = 62 commits, HEAD 30711e56 ahead 1 of origin/main"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Ignition: MCP client, Voice, and PR #8 merged",
+    "summary": "An MCP client connects the desk to manicule from Settings. Voice learns the author's voice and scores drafts, destructive Ideas actions ask first, and pull request #8 merged with the Voice, Ideas and launcher work.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/Ignition"
+    ],
+    "evidence": "Ignition 313eff4d, 290b300d"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Ignition SECURITY.md: what the app reads, stores, and never does",
+    "summary": "A security note written before release: what the app reads, what it stores, and where the keychain claim stops. The wording was tightened twice after review.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/Ignition"
+    ],
+    "evidence": "Ignition 2b3de176 plus three tightening commits"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Museum: THE ANNEX opens, and every card shows its uid",
+    "summary": "A seventh room, THE ANNEX, was added for the 18 cards with no room yet. Each card now shows its uid in a modal, and the card data is gated so the page fails closed on bad input. Validator: 123 cards, 7 clusters, 101 steals, 22 parked, three warnings (37 cards with no next action, 18 shared accession numbers, 35 cross-listed).",
+    "category": "ship",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/museum/"
+    ],
+    "evidence": "house-hub 057c39a; node museum/check-cards.mjs exits 0 with 3 warnings"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Code index: all 55 public repos on one page",
+    "summary": "Grouped index generated from the GitHub API — Termy 5, calcs 9, money 5, trading 8, AI lab 10, packets 8, records 6, side 4 — with language, fork flag and last push per repo. 55 links, 55 unique.",
+    "category": "ship",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/repos/"
+    ],
+    "evidence": "house-hub 83dbc06; GitHub API read of jpanasuk-netizen"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Museum card L100: how to write a viral X Article with Grok Bot",
+    "summary": "Miguel Rovira's Article, transcribed in full to museum/hooks/, with the eleven-section shape broken out: result title, plain banner, dated before-and-after, honest note, day-by-day numbers, one link and one question. His 420,939 views and 760,000+ total are labelled as his.",
+    "category": "media",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/museum/"
+    ],
+    "evidence": "house-hub 2f744ee; museum/hooks/miguelrodrov-viral-articles-grok-bot.md"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Bus report published: Nov 17 – Dec 7",
+    "summary": "A week page built from the Connecture archive: 20 frames since Nov 17, 18 daily Leo-Bot digests, one new seat (Command Code, Nov 22) and no replies, plus the ledger of what shipped outside the bus — 28 house-hub commits and 62 Ignition commits.",
+    "category": "agents",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html"
+    ],
+    "evidence": "GET /api/bus/archive?limit=500 at 127.0.0.1:8765 (read-only), taken 2026-12-07; house-hub 74b8576"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Grok for Builders application published at /apply/",
+    "summary": "The three-page application built from the 55 repos and this desk is now a public page, so the form has a URL to point at. The X handle is still blank in the draft, so the page leaves the X line out instead of showing a bracket.",
+    "category": "hunt",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/apply/"
+    ],
+    "evidence": "house-hub b89fe7b; the live page returned HTTP 200 on 2026-12-07"
   }
 ]

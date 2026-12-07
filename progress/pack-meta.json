@@ -1,8 +1,12 @@
 {
- "range": "2026-07-01 → 2026-11-20 (America/Chicago)",
- "built": "2026-11-20 · 21-day card added; ISO weeks 46 and 47 added; week 45 closed; week 47 through Nov 20; timeline newest-first",
+ "range": "2026-07-01 → 2026-12-07 (America/Chicago)",
+ "built": "2026-12-07 · Nov 21–Dec 7 added: museum cards L73–L100, THE ANNEX, 55-repo code index, Connecture bus report, Grok for Builders application, Ignition rebrand → SECURITY.md; timeline newest-first",
  "rules": "dated evidence preferred · tool named per win · no invented revenue $ · no secrets / .env",
  "themes": [
+  {
+   "label": "Nov 21 – Dec 7 receipts",
+   "blurb": "28 museum cards (L73–L100) and THE ANNEX, three full transcriptions in museum/hooks/, the 55-repo code index, the Connecture bus report, and Ignition from rebrand to SECURITY.md. Bus: 20 frames, 18 digests, one new seat, no replies."
+  },
   {
    "label": "Nov 8–20 receipts",
    "blurb": "19 calculator pages live (10 on Nov 10, 9 on Nov 17), SEO pass 2, Termy XL install (PR #2 unmerged), CoderLegion Termy X piece, MeshKore relist, Q Streaming deck sent, MadeForBrunettes preview (not live, nothing spent), Wells Fargo fellowship submitted, 192 Pinterest pins in the Oct 31–Nov 20 window."
@@ -429,6 +433,26 @@
    "item": "Machine Room Shorts Oct 18–19 producer",
    "status": "PARTIAL",
    "notes": "YouTube RSS shows 15 Shorts published Oct 18–19, but Muse Code session logs on LightBringer don't name these titles, and HermesVault clockwork Oct 19 says DRY. Uploads are listed; no agent is credited. Instagram uploads not independently checked."
+  },
+  {
+   "item": "Bus digests for Dec 2 and Dec 3",
+   "status": "GAP",
+   "notes": "The Connecture archive holds 20 frames since Nov 17, 18 of them daily digests, with no trends frame for Dec 2 or Dec 3 and no replies in the window."
+  },
+  {
+   "item": "Pinterest, Search Console and YouTube after Nov 20",
+   "status": "NOT CLAIMED",
+   "notes": "No source note or commit after Nov 20 records pins, impressions, clicks or uploads, so this page claims no later totals for any of them."
+  },
+  {
+   "item": "Cloudflare Search for Agents (L87)",
+   "status": "pending",
+   "notes": "L87 is a local plan only. DNS for seven zones was proxied on Nov 26; the dashboard toggle is still pending, and no search endpoint is enabled."
+  },
+  {
+   "item": "MadeForBrunettes preview store",
+   "status": "NOT LIVE",
+   "notes": "Built Nov 20 with draft products. Still a preview, nothing spent."
   }
  ]
 }
