@@ -558,3 +558,23 @@ footer a { color: var(--accent2); }
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.85rem;
 }
+
+/* ultrawide-first layout (Dec 8, 2026) */
+@media (min-width: 1100px) {
+  .wrap { max-width: min(3200px, 96vw); padding: 0 clamp(1rem, 2.6vw, 5rem) 3.5rem; }
+  #weeks, #last-21 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1rem, 1.4vw, 2rem); align-items: stretch; }
+  #weeks > h2, #last-21 > h2, #last-21 > div, #weeks > p { grid-column: 1 / -1; }
+  #weeks > div[id^="week-"] { margin: 0 0 clamp(1rem, 1.4vw, 2rem) !important; height: auto; }
+}
+@media (min-width: 1100px) and (max-width: 1799px) {
+  #weeks, #last-21 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1800px) {
+  #last-21 > div > ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem clamp(1.5rem, 2.4vw, 3.5rem); }
+}
+@media (min-width: 1100px) and (max-width: 1799px) {
+  #last-21 > div > ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem 2rem; }
+}
+@media (min-width: 1100px) {
+  #last-21 > div > ul > li { margin: 0; }
+}

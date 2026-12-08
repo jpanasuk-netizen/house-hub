@@ -8,9 +8,9 @@
 - Grok for Builders application: [https://jpanasuk-netizen.github.io/house-hub/apply/](https://jpanasuk-netizen.github.io/house-hub/apply/)
 - Week Dec 2–8: [https://jpanasuk-netizen.github.io/house-hub/week/2026-12-08.html](https://jpanasuk-netizen.github.io/house-hub/week/2026-12-08.html)
 - Week Nov 21–Dec 1: [https://jpanasuk-netizen.github.io/house-hub/week/2026-11-21.html](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-21.html)
-- Recent week notes: [week of 2026-11-13](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-13.html), [week of 2026-11-06](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-06.html)
-- Bus report Nov 16 – Dec 6: [https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html](https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html)
 - Updates Nov 17 – Dec 7: [https://jpanasuk-netizen.github.io/house-hub/updates/](https://jpanasuk-netizen.github.io/house-hub/updates/)
+- Bus report Nov 16 – Dec 6: [https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html](https://jpanasuk-netizen.github.io/house-hub/week/2026-12-07.html)
+- Recent week notes: [week of 2026-11-13](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-13.html), [week of 2026-11-06](https://jpanasuk-netizen.github.io/house-hub/week/2026-11-06.html)
 
 ## Free calculators
 - [GeneratorSizer](https://generator-sizer.com/)
