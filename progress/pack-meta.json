@@ -1,8 +1,12 @@
 {
- "range": "2026-07-01 → 2026-12-07 (America/Chicago)",
- "built": "2026-12-07 · Nov 21–Dec 7 added: museum cards L73–L100, THE ANNEX, 55-repo code index, Connecture bus report, Grok for Builders application, Ignition rebrand → SECURITY.md; timeline newest-first",
+ "range": "2026-07-01 → 2026-12-12 (America/Chicago)",
+ "built": "2026-12-12 · Dec 8–12 geterdones added: 8 calculator pages, week rollups, Oracle release, Connecture Command Code seat and Messages rewrite, Termy X ignition scanner work, Ignition rc.14, Connecture update on LightBringer, Hermes on OpenRouter, AWS Activate staged, Pinterest drafts",
  "rules": "dated evidence preferred · tool named per win · no invented revenue $ · no secrets / .env",
  "themes": [
+  {
+   "label": "Dec 6–12 receipts",
+   "blurb": "Connecture Messages rewrite (PR #3) and the Command Code seat (PR #2), installed at 8dff1c3 with 165 tests passing; Termy X ignition scanner work merged into Ignition rc.14; Hermes main model on OpenRouter; AWS Activate Founders staged, not submitted; 8 calculator pages on Dec 8; Pinterest drafts only."
+  },
   {
    "label": "Nov 21 – Dec 7 receipts",
    "blurb": "28 museum cards (L73–L100) and THE ANNEX, three full transcriptions in museum/hooks/, the 55-repo code index, the Connecture bus report, and Ignition from rebrand to SECURITY.md. Bus: 21 frames Nov 16 – Dec 6, 19 digests, one new seat, no replies."
@@ -209,6 +213,26 @@
   }
  ],
  "gaps": [
+  {
+   "item": "Ignition version installed on LightBringer (Dec 12)",
+   "status": "PARTIAL",
+   "notes": "rc.14 was installed early Dec 12, but the ignition.exe the shortcuts open reported 1.0.0-rc.13 at 9:30 AM CT (file time 7:45 AM CT). The rc.14 build is kept as a .bak. Not claimed as rc.14 installed."
+  },
+  {
+   "item": "AWS Activate Founders application (Dec 12)",
+   "status": "pending",
+   "notes": "Staged only. Not submitted, not approved. The AWS account was opened on the Free plan, which AWS says is not eligible for Activate credits."
+  },
+  {
+   "item": "Pinterest batches Dec 8–12",
+   "status": "BLOCKED",
+   "notes": "Drafts only. Posting is held by a Pinterest rate limit (429) and waits for Jeremy's approval. No pins from these batches are claimed as posted."
+  },
+  {
+   "item": "Revenue, rankings and traffic for Dec 6–12",
+   "status": "NEVER INVENTED",
+   "notes": "No revenue, ranking or traffic figure is stated for this week. The Friday rollup for Dec 5–11 records no bank clears."
+  },
   {
    "item": "July 2026 day-level events",
    "status": "GAP",

@@ -2087,5 +2087,133 @@
       "https://jpanasuk-netizen.github.io/house-hub/apply/"
     ],
     "evidence": "house-hub b89fe7b; the live page returned HTTP 200 on 2026-12-07"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "House hub: Nov 21–Dec 1 and Dec 2–8 week rollups, and progress week cards",
+    "summary": "Two week roundup pages went up with commit links, and the progress page gained matching week cards for Nov 21–Dec 1 and Dec 2–8. A follow-up put the lists in date order and widened the layout for ultrawide screens.",
+    "category": "ship",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/week/2026-12-08.html",
+      "https://jpanasuk-netizen.github.io/house-hub/week/2026-11-21.html"
+    ],
+    "evidence": "house-hub 3f0ca91, 97f7a2a"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Eight new calculator pages live on six sizer sites",
+    "summary": "Jeremy approved \"Build all 8\" at 11:54 AM CT. The pages went up on generator, welding, battery, HVAC, chicken (two pages) and trailer (two pages), with link-ins from existing pages. No solar, aquarium or shoppacks changes this week.",
+    "category": "sites",
+    "links": [
+      "https://generator-sizer.com/best-size-portable-generator-for-a-house.html",
+      "https://welding-calculator.com/mig-vs-tig-for-beginners.html"
+    ],
+    "evidence": "generatorsizer 722b85e; weldingcalc c7a0a79; battery-bank-sizer e0fabfd; hvacloadcalc 254ac9e; chickencoopcalc db659c7; trailertowcalc f6aa9dd; /workspace/seo-ops/build-report-2026-12-08.md (live check 52 of 52 URLs); Leo CC queue Dec 8 evening (IndexNow HTTP 200 on 6 hosts, GSC sitemap submit HTTP 204 on 9 properties)"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Oracle: sanitized public vault released",
+    "summary": "The public Oracle vault was released after a privacy-clean rebuild. The release commit landed Dec 9 at 6:36 AM CT and is titled as the Dec 8 release.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/oracle"
+    ],
+    "evidence": "oracle d558fec; house-hub week/2026-12-08.html (release commit 8c2e3f4)"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Connecture: Command Code gets a desk seat on the bus (PR #2)",
+    "summary": "Connecture had no Command Code reply path. PR #2 added a desk seat that sends talk prompts to the Command Code Provider API and posts the reply, or a clear setup error, back to the bus. Merged Dec 11 at 7:30 AM CT; the local install fast-forwarded to b5c8757 at 7:31 AM CT.",
+    "category": "agents",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/2"
+    ],
+    "evidence": "connecture b5c8757 (merge of e278f30, e1f37a1); LightBringer /home/jpanasuk/connecture git reflog"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Termy X ignition branch: hidden 20-minute popular view and reply-as fix",
+    "summary": "A hidden sort keeps only posts at most 20 minutes old, ranked by engagement, reached from the per-column sort toggle. The reply-as handle now defaults to @Jasper_Black and falls back to the tagline when the handle is empty.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/termy-x/commit/5cb2d585"
+    ],
+    "evidence": "termy-x ignition 5cb2d585 (Dec 11, 12:01 AM CT)"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Termy X ignition branch: Viral X Scanner lane",
+    "summary": "A Scanner tab ranks subject searches by velocity, tracks published posts with 10-minute snapshots for 24 hours, raises spike and milestone alerts, and exports CSV per card. Internal FORMATPICKS/HOOKPICKS messages no longer leak into the header note. Merged into termy-x ignition at 69b3a0e.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/termy-x/commit/ce4fea38"
+    ],
+    "evidence": "termy-x ignition ce4fea38, 69b3a0e (Dec 11, 11:21–11:22 PM CT)"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Connecture rewrite: Messages, where every seat, service and tenant is a conversation (PR #3)",
+    "summary": "Connecture now opens on a Messages screen: chat list, bubbles, tapbacks, replies, typing dots, read and queued receipts. Every seat, eight services that answer from live state, and tenants with shares sit behind it as conversations; the classic desk stays at #bots. Four chat tools let agents read and send, and the gate drops every x-connecture-* header a caller sends. Merged to main at 8dff1c3 at 11:20 PM CT Dec 11.",
+    "category": "agents",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/3",
+      "https://github.com/jpanasuk-netizen/connecture/commit/8dff1c3"
+    ],
+    "evidence": "connecture 8dff1c3 (merge of cb8b4e0, 014c22d); cb8b4e0 touches 57 files"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Ignition rc.14: the Termy X ignition work merged and released on the ignition branch",
+    "summary": "Release 1.0.0-rc.14 on the Ignition ignition branch. It merged termy-x ignition 69b3a0e (Viral X Scanner, hidden 20-minute view, reply-as fix). New in rc.14: tones confirm themselves on Write and the reply box, Next idea fills Base idea from the Ideas shelf, Reply Feed floats breaking-out posts up and sinks cooling ones, a Termy button in the nav, a video-engine check in Settings, and ignition.exe in the Windows Setup. D:\\Ignition\\repo was checked out to ignition at d54df0d at 4:18 AM CT.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/Ignition/commit/d54df0d",
+      "https://github.com/jpanasuk-netizen/Ignition/commit/ca00698"
+    ],
+    "evidence": "Ignition ignition d54df0d (Dec 12, 3:48 AM CT), ca00698d, 18bb4daf, c79501d5, b01e333d, a5953c7c, d7bbeec3; docs/releases/1.0.0-rc.14.md; D:\\Ignition\\repo reflog"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Ignition on LightBringer: shortcuts repointed, but the installed exe is rc.13 now",
+    "summary": "At 4:29 AM CT the desktop and Start menu Ignition and Termy XL shortcuts were pointed at %LOCALAPPDATA%\\Ignition\\ignition.exe, and the rc.14 build (4:27 AM CT) was installed there. Later the same morning that file was replaced: as of 9:30 AM CT the installed ignition.exe reports 1.0.0-rc.13 (file time 7:45 AM CT), and the rc.14 build is kept as ignition.exe.20261212-061931.bak. The shortcuts still open that path.",
+    "category": "ship",
+    "links": [],
+    "evidence": "LightBringer shortcut targets and LastWriteTime (Ignition.lnk, Termy XL.lnk, desktop and Start menu, 12/12/2026 4:29 AM); VersionInfo of ignition.exe and its .bak copies; C:\\Users\\jpana\\shortcut-backup-20261212"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Connecture updated on LightBringer to latest main 8dff1c3",
+    "summary": "The local install moved from b5c8757 to 8dff1c3 by fast-forward at 3:56 AM CT, was built, and the services came back up: api on 8765, gate on 8790 and the bus on 8789 were listening on Dec 12. The GUI is at localhost:8765. A rerun on Dec 12 at 9:28 AM CT passed 165 of 165 tests, and doctor reported all green.",
+    "category": "agents",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture"
+    ],
+    "evidence": "LightBringer /home/jpanasuk/connecture reflog (8dff1c3 HEAD@{2026-12-12 03:56:02 -0600}: merge origin/main: Fast-forward, from b5c8757); npm test: 165 passed (165); npm run doctor: All green; ss -ltn shows 8765, 8790, 8789"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Windows Hermes: main model moved to OpenRouter",
+    "summary": "The main Hermes config now uses provider openrouter with default z-ai/glm-5.3-flash (config saved 5:21 AM CT). All 22 profile configs stay on Command Code.",
+    "category": "ai-stack",
+    "links": [],
+    "evidence": "LightBringer %LOCALAPPDATA%\\hermes\\config.yaml model block; profiles/*/config.yaml provider read Dec 12 (22 of 22 commandcode)"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "AWS Activate Founders application staged for Q Streaming LLC",
+    "summary": "The application was filled in and staged with AWS through the Startup Advisor flow, on the Founders tier with no Org ID. Staged is not submitted: Jeremy still has to sign in with a Builder ID, link the AWS account and submit. The AWS account was opened on the Free plan, which AWS says cannot get Activate credits, so it needs the Paid plan before submitting.",
+    "category": "hunt",
+    "links": [
+      "https://aws.amazon.com/startups/credits/"
+    ],
+    "evidence": "pending — staged Dec 12 per the SEO Bot session record; /workspace/aws-activate/application-draft.md (draft only)"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Pinterest: daily pin drafts Dec 8–12, none posted from these batches",
+    "summary": "A 12-pin draft batch on Dec 8, then 5-pin batches (2 generator, 3 CONNECT/House Hub) on Dec 9, 10, 11 and 12. Every manifest says DRAFT — NOT PUBLISHED. Posting is held by a Pinterest rate limit and waits for Jeremy's approval.",
+    "category": "media",
+    "links": [],
+    "evidence": "/workspace/pinterest-pins-2026-12-08/ through -12-12/ MANIFEST.md and handoff.txt"
   }
 ]
