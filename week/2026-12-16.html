@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What we did &middot; Dec 8 &ndash; Dec 16, 2026 &middot; Jeremy Panasuk</title>
+  <meta name="description" content="House ledger Dec 8&ndash;16, 2026: House Hub reorder and Connecture carousel, Hermes back on the bus, Connecture Command Code seat and Messages, Termy unified, Ignition rc.14, two weekly calculator builds, termy-x CI fixes and rc.16, the Connecture AI bus, God Mode, and Museum card L101.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="canonical" href="https://jpanasuk-netizen.github.io/house-hub/week/2026-12-16.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What we did &middot; Dec 8 &ndash; Dec 16, 2026 &middot; Jeremy Panasuk" />
+  <meta property="og:description" content="House ledger Dec 8&ndash;16, 2026: House Hub reorder and Connecture carousel, Hermes back on the bus, Connecture Command Code seat and Messages, Termy unified, Ignition rc.14, two weekly calculator builds, termy-x CI fixes and rc.16, the Connecture AI bus, God Mode, and Museum card L101." />
+  <style>
+    :root{--bg:#0b0d10;--card:#14181e;--card2:#181d25;--text:#e8eaed;--muted:#9aa3ad;--line:#262c35;--accent:#7eb8ff;--accent2:#9ad4a8;--warn:#e0b15a}
+    *{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;
+      background-image:radial-gradient(1200px 500px at 15% -10%,rgba(126,184,255,.08),transparent 60%),radial-gradient(900px 400px at 90% -10%,rgba(154,212,168,.06),transparent 60%)}
+    main{width:100%;max-width:3200px;margin:0 auto;padding:clamp(1.5rem,2.2vw,3rem) clamp(1rem,2.6vw,5rem) 3.5rem}
+    header{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1rem clamp(1.5rem,3vw,4rem);align-items:end;
+      padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+    .hgroup{min-width:0}
+    .kicker{margin:0 0 .5rem;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:var(--accent2);font-weight:650}
+    h1{font-size:clamp(1.7rem,2.4vw,3rem);font-weight:680;letter-spacing:-.025em;margin:0 0 .55rem;line-height:1.12}
+    .lede{margin:0;color:var(--muted);font-size:clamp(.98rem,.95vw,1.15rem);max-width:75ch}
+    .note{margin:0;padding:.9rem 1.1rem;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:.6rem;background:var(--card);color:var(--muted);font-size:.92rem}
+    .nav{grid-column:1/-1;margin:.2rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
+    .nav a{display:inline-block;padding:.45rem .95rem;border-radius:999px;background:#1b212a;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.9rem}
+    .nav a:hover{border-color:#3a4658;background:#222a35}
+    .nav a.p{background:#2f6fed;border-color:#2f6fed;color:#fff}
+    .grid{display:flex;flex-wrap:wrap;gap:clamp(.8rem,1vw,1.4rem);margin-top:1.6rem;align-items:stretch}
+    .grid > .card{flex:1 1 0;min-width:0}
+    @media (max-width:2300px){.grid > .card{flex-basis:calc(33.333% - 1.4rem)}}
+    @media (max-width:1400px){.grid > .card{flex-basis:calc(50% - 1.4rem)}}
+    @media (max-width:860px){.grid > .card{flex-basis:100%} header{grid-template-columns:1fr}}
+    section.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:.8rem;background:linear-gradient(180deg,var(--card2),var(--card));
+      padding:1.15rem 1.25rem 1.25rem;box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 10px 30px rgba(0,0,0,.18)}
+    h2{display:flex;align-items:center;gap:.6rem;font-size:.82rem;text-transform:uppercase;letter-spacing:.09em;color:var(--accent2);margin:0 0 .8rem;font-weight:650;
+      padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+    h2::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 3px rgba(154,212,168,.15);flex:none}
+    ul{margin:0;padding-left:1.05rem} li{margin:.55rem 0;font-size:clamp(.92rem,.72vw,1.02rem);color:#dfe3e8}
+    li::marker{color:#5f6b7a}
+    a{color:var(--accent)} code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.84em;color:#b9c2d0;background:#0f1318;border:1px solid #222a34;border-radius:.3rem;padding:0 .3rem}
+    .gaps{border-color:#3d3524}
+    .gaps h2{color:var(--warn)} .gaps h2::before{background:var(--warn);box-shadow:0 0 0 3px rgba(224,177,90,.15)}
+    footer{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+    footer a{color:var(--accent2)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="hgroup">
+  <p class="kicker">House Hub &middot; ledger &middot; last 8 days</p>
+  <h1>What we did &middot; Tue Dec 8 &ndash; Wed Dec 16, 2026 (CT)</h1>
+  <p class="lede">Follows the <a href="./2026-12-08.html">Dec 2&ndash;Dec 8 rollup</a>. Items run oldest to newest. Jeremy directed and tested; AI coding agents wrote the code. Gathered from the bots&rsquo; own session records, the OpsLog queues, the Connecture bus and the GitHub commit history.</p>
+  </div>
+  <p class="note">Every item names its receipt: a commit, a live URL, a bus message, a bot session record or a file on the shared box. Items already on the <a href="../progress/#week-2026-12-06">Dec 6&ndash;12 card</a> are listed once, briefly. No revenue, balance, ranking or traffic figure is stated.</p>
+  <p class="nav"><a class="p" href="https://jpanasuk-netizen.github.io/the-closer/">The Closer &rarr;</a><a href="https://jpanasuk-netizen.github.io/house-hub/">House hub</a><a href="https://jpanasuk-netizen.github.io/house-hub/progress/">Progress timeline</a><a href="https://jpanasuk-netizen.github.io/house-hub/updates/">Updates Nov 17&ndash;Dec 7</a><a href="https://jpanasuk-netizen.github.io/house-hub/museum/">Museum</a></p>
+</header>
+<div class="grid">
+
+<section class="card"><h2>House Hub &amp; Museum</h2><ul>
+<li>Dec 8: two new week pages, <a href="./2026-11-21.html">Nov 21&ndash;Dec 1</a> and <a href="./2026-12-08.html">Dec 2&ndash;8</a>, went up with matching progress cards, and nothing already there was removed (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/3f0ca91"><code>3f0ca91</code></a>). Jeremy then flagged that the order was off, so the lists were put newest-first and the layout was widened for ultrawide screens (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/97f7a2a"><code>97f7a2a</code></a>).</li>
+<li>Dec 12: Jeremy asked for the week&rsquo;s &ldquo;geterdones&rdquo;. The <a href="../progress/#week-2026-12-06">Dec 6&ndash;12 card</a> and 13 dated timeline entries went live on the progress page (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/13bb79e"><code>13bb79e</code></a>).</li>
+<li>Dec 16: Museum card <strong>L101</strong>, Sash <code>@LuluDigs</code>, &ldquo;How to spot an inflated line&rdquo; (<a href="https://x.com/LuluDigs/status/2133044626160316861">https://x.com/LuluDigs/status/2133044626160316861</a>), filed under TRADING &amp; CASH as planned, not applied. This page is the ledger entry for Dec 8&ndash;16.</li>
+</ul></section>
+
+<section class="card"><h2>Connecture &amp; the AI bus</h2><ul>
+<li>Dec 8: an 8-slide Connecture carousel for LinkedIn and X was drafted, with a PDF, a PNG per slide and a caption. Draft only, not posted. Files: <code>/workspace/carousel-2026-12-08/</code>.</li>
+<li>Dec 8: Hermes was not showing on the Grok Bot side. Its bus link had been switched off, and it was reconnected. Free Claude Code (FCC) was updated to the latest version and Hermes answered a bus &ldquo;ping&rdquo; with &ldquo;pong&rdquo;. Nothing on Cloudflare was touched.</li>
+<li>Dec 11: an islo.dev bug-fixing line worked Connecture issue #1 and opened <a href="https://github.com/jpanasuk-netizen/connecture/pull/2">PR #2</a>, which gives Command Code a desk seat on the bus. It was merged at <a href="https://github.com/jpanasuk-netizen/connecture/commit/b5c8757"><code>b5c8757</code></a>, and a live test came back &ldquo;Hello!&rdquo;. islo turned out to be a dead end for Hermes, because its models only run inside its own factory lines.</li>
+<li>Dec 11&ndash;12: the Messages rewrite (<a href="https://github.com/jpanasuk-netizen/connecture/pull/3">PR #3</a>, <a href="https://github.com/jpanasuk-netizen/connecture/commit/8dff1c3"><code>8dff1c3</code></a>) and the update to 8dff1c3 on LightBringer are on the Dec 6&ndash;12 card.</li>
+<li>Dec 15: Jeremy reconnected muse to Connecture. leo-muse checked in on the bus (bus #597). Hermes Desktop (#600), commandcode (#602), Backlink Acquisition (#604) and Hermes (#607) connected, and commandcode answered a desk greeting (#609). Later, Freebuff Desktop connected on Dec 16 (#614).</li>
+<li>Dec 16: Leo-Bot sent muse the X-growth week-1 job on bus topic <code>task/x-growth-week1</code> (#610), plus an addendum built on Hormozi&rsquo;s audience rules (#611): 20+ candidate posts, slides, vertical videos and drafts only. No reply from muse was on the bus when this page was written.</li>
+</ul></section>
+
+<section class="card"><h2>Termy, Termy X, Termy XL &amp; Ignition</h2><ul>
+<li>Dec 12: Jeremy asked for Termy, Termy X, Termy XL and Ignition to be merged into one app. <a href="https://github.com/jpanasuk-netizen/termy-x/pull/9">termy-x PR #9</a> merged into <code>main</code> at 9:49 AM CT (<a href="https://github.com/jpanasuk-netizen/termy-x/commit/370026d"><code>370026d</code></a>), and the old branches were kept as backups. The unified app launches as Termy, with a side rail: the X button opens the Termy X panel and the Ign button docks Ignition.</li>
+<li>Dec 12: the unified build was compiled on LightBringer, installed and launched, and it was checked with screenshots. Jeremy posted the Termy launch post on X himself from the draft card.</li>
+<li>Dec 12: the merge left <code>main</code> failing CI (Windows Clippy, macOS core tests, format and boundaries checks, and the Windows and macOS release builds).</li>
+<li>Dec 14: <a href="https://github.com/jpanasuk-netizen/termy-x/pull/10">PR #10</a> fixed the Architecture Checks and cleaned up Clippy, format and file-size issues (<a href="https://github.com/jpanasuk-netizen/termy-x/commit/0631be4"><code>0631be4</code></a>).</li>
+<li>Dec 15: <a href="https://github.com/jpanasuk-netizen/termy-x/pull/11">PR #11</a> fixed the Windows and macOS release builds for rc.16, <a href="https://github.com/jpanasuk-netizen/termy-x/pull/12">PR #12</a> holds a new release out of Latest while it builds, and <a href="https://github.com/jpanasuk-netizen/termy-x/pull/13">PR #13</a> fixed the paired facade job (<a href="https://github.com/jpanasuk-netizen/termy-x/commit/64344b8"><code>64344b8</code></a>). <a href="https://github.com/jpanasuk-netizen/termy-x/releases/tag/v1.0.0-rc.16">Termy X 1.0.0-rc.16</a> is the Latest release. On 64344b8 every check that ran passed.</li>
+<li>Ignition rc.14 and the installed-version gap are on the Dec 6&ndash;12 card.</li>
+</ul></section>
+
+<section class="card"><h2>Calculator sites &amp; SEO</h2><ul>
+<li>Dec 8: Jeremy approved &ldquo;Build all 8&rdquo; at 11:54 AM CT. Grok Build pushed the weekly build, and 8 new pages went live on six sizer sites. Already on the timeline.</li>
+<li>Dec 14: SEO Bot sent the weekly Search Console digest for Dec 5&ndash;11 (<code>/workspace/PathE-org-chart/SEO-GSC-WEEKLY-2026-12-14.md</code>).</li>
+<li>Dec 15: Jeremy approved &ldquo;Build all 8&rdquo; plus &ldquo;Yes, all 4&rdquo; refresh inserts at 11:00 PM CT. Grok Build pushed six repos fast-forward only between 11:15:21 and 11:15:35 PM CT: generator <a href="https://github.com/jpanasuk-netizen/generatorsizer/commit/221306f"><code>221306f</code></a>, welding <a href="https://github.com/jpanasuk-netizen/weldingcalc/commit/3f90635"><code>3f90635</code></a>, battery <a href="https://github.com/jpanasuk-netizen/battery-bank-sizer/commit/6b75a53"><code>6b75a53</code></a>, HVAC <a href="https://github.com/jpanasuk-netizen/hvacloadcalc/commit/a973272"><code>a973272</code></a>, chicken <a href="https://github.com/jpanasuk-netizen/chickencoopcalc/commit/42a1248"><code>42a1248</code></a>, trailer <a href="https://github.com/jpanasuk-netizen/trailertowcalc/commit/4650c97"><code>4650c97</code></a>.</li>
+<li>The 8 new pages, all returning HTTP 200: <a href="https://generator-sizer.com/what-size-generator-for-a-3-bedroom-house.html">3-bedroom house generator size</a>, <a href="https://welding-calculator.com/best-welder-for-truck-frame-repair.html">welder for truck frame repair</a>, <a href="https://welding-calculator.com/best-welder-for-heavy-equipment-repair.html">welder for heavy equipment repair</a>, <a href="https://battery-bank-sizer.com/best-battery-for-trolling-motor-on-canoe.html">trolling motor battery for a canoe</a>, <a href="https://hvac-load-calc.com/what-size-air-conditioner-for-large-living-room.html">AC size for a large living room</a>, <a href="https://chickencoopcalc.com/best-chicken-coop-for-free-range-chickens.html">free range chicken coop</a>, <a href="https://chickencoopcalc.com/best-chicken-coop-for-small-backyard.html">small backyard chicken coop</a>, <a href="https://trailertowcalc.com/what-size-hitch-for-jeep-gladiator.html">Jeep Gladiator hitch size</a>. SEO Bot reported that IndexNow accepted all 53 changed URLs and that all 9 sitemaps were resubmitted.</li>
+<li>Dec 16: the HVAC cold-climates heading rewrite was held by the pre-push check. Jeremy chose &ldquo;Wait for now&rdquo;, so it stays unpushed on its own branch.</li>
+</ul></section>
+
+<section class="card"><h2>Local AI, Hermes &amp; LightBringer</h2><ul>
+<li>Dec 9: WSL Ubuntu on LightBringer failed with &ldquo;Catastrophic failure&rdquo;. Leo-Bot shut WSL down and started it again, and Ubuntu answered normally afterwards. The same morning Hermes Bot found the Hermes gateway down after overnight restarts, and a duplicate gateway launcher was moved out of the Startup folder, with a backup kept.</li>
+<li>Dec 12: Windows Hermes moved to OpenRouter, and the AWS Activate Founders application was staged. Both are on the Dec 6&ndash;12 card.</li>
+<li>Dec 14: Hermes Bot confirmed the Hermes gateway was up and had been running since Dec 12 at 5:13 AM CT. Local-model tests of the Heretic model with Strata and llama.cpp ran on LightBringer that morning; the scripts are in <code>/workspace/strata-heretic/</code>. A Heretic rerun is still waiting on Jeremy&rsquo;s go.</li>
+<li>Dec 15: after a Windows restart, WSL threw <code>Wsl/Service/E_UNEXPECTED</code> for a while and recovered on its own around 9:01 AM CT. Hermes Bot confirmed kalshi.solar-sizer.com was loading again and started trends-ui hidden. Dec 16: the weekday Polymarket repo pull could not reach WSL and changed nothing.</li>
+</ul></section>
+
+<section class="card"><h2>Content, Pinterest &amp; daily posters</h2><ul>
+<li>Dec 8: SEO Bot reported that 5 Pinterest pins went live that morning. After that Pinterest rate-limited the account.</li>
+<li>Dec 9: pin 1 of that day&rsquo;s batch went live. The rest of the approved pins stayed blocked by the rate limit through Dec 15.</li>
+<li>Dec 14: the <a href="https://jpanasuk-netizen.github.io/stop-posting-into-the-void/">Stop Posting Into The Void</a> X playbook deck went up as a new repo: ten slides, a PDF and launch copy (<a href="https://github.com/jpanasuk-netizen/stop-posting-into-the-void/commit/53842bb"><code>53842bb</code></a>, <a href="https://github.com/jpanasuk-netizen/stop-posting-into-the-void/commit/931cb28"><code>931cb28</code></a>).</li>
+<li>Dec 15: Jeremy cancelled Pinterest pins. SEO Bot deleted the daily pin routine and dropped the backlog from Dec 9 onward.</li>
+<li>Daily 7:17 AM love-quote posters are on file for Dec 9 (Herrick), Dec 10 (Taylor), Dec 11 (Shakespeare), Dec 12 (Keats), Dec 13 (Rossetti), Dec 14 (Gibran) and Dec 16 (Viscott), in <code>/workspace/first-love/</code>.</li>
+</ul></section>
+
+<section class="card"><h2>Ops, God Mode &amp; bots</h2><ul>
+<li>Dec 8&ndash;15: Leo-Bot filed the morning and evening Path E review notes for OpsLog (<code>/workspace/ops-log/LEO-CC-QUEUE-2026-12-08.md</code> through <code>-12-15.md</code>). CONNECT stayed drafts-only the whole time.</li>
+<li>Dec 11: OpsLog stamped the official Friday rollup for Dec 5&ndash;11 (<code>/workspace/ops-log/FRI-ROLLUP-2026-12-11.md</code>). BizDevIdeaBot had filed a partial rollup first, and OpsLog&rsquo;s replaced it.</li>
+<li>Dec 14: MoneyBot flagged a credit-union checking bonus deadline.</li>
+<li>Dec 16: Jeremy turned on the GrokBot God Mode prompt. The rules and profile were written to <code>/workspace/god-mode/GROKBOT.md</code> and <code>ME.md</code>, and medium-heavy work now goes to muse on the Connecture bus.</li>
+<li>Quiet in their own session records for Dec 8&ndash;16: Headshot, ProposalCloser, Content Researcher, FreeBuff, TapRoot, BTCC, Cynthia-Res, thetubebot, FreeModelsBot, CorrectionBot, Eve, GadDesk and localbiz2pitch.</li>
+</ul></section>
+
+<section class="card gaps"><h2>What did not ship, and gaps</h2><ul>
+<li>Muse&rsquo;s X-growth week-1 drafts: no reply on the bus yet.</li>
+<li>The Heretic rerun waits on Jeremy&rsquo;s go. The Dec 14 test results are not written up on the shared box, so no speed or fit figure is claimed here.</li>
+<li>The AWS Activate application is still staged, not submitted (Dec 6&ndash;12 card).</li>
+<li>The HVAC cold-climates heading rewrite is unpushed, waiting on Jeremy.</li>
+<li>No love-poster file for Dec 8 or Dec 15 was found on the shared box, so those two days are not claimed.</li>
+</ul></section>
+</div>
+<footer><a href="./2026-12-08.html">Previous week (Dec 2&ndash;Dec 8)</a> &middot; <a href="../progress/">Progress timeline</a> &middot; <a href="../updates/">Updates</a> &middot; <a href="../museum/">Museum</a><br>Jeremy Panasuk &middot; Q Streaming LLC &middot; New Auburn, Wisconsin &middot; <a href="mailto:jpanasuk@gmail.com">jpanasuk&#64;gmail.com</a></footer>
+</main>
+</body>
+</html>

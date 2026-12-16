@@ -2215,5 +2215,154 @@
     "category": "media",
     "links": [],
     "evidence": "/workspace/pinterest-pins-2026-12-08/ through -12-12/ MANIFEST.md and handoff.txt"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Connecture carousel drafted: 8 slides for LinkedIn and X",
+    "summary": "Jeremy asked for slides about something the house had worked on. An 8-slide Connecture carousel was made with a PDF, one PNG per slide and a caption. Draft only, not posted.",
+    "category": "media",
+    "links": [],
+    "evidence": "/workspace/carousel-2026-12-08/ (connecture-carousel.pdf, slide-01..08.png, caption.md); Leo-Bot session record Dec 8 9:56 AM CT",
+    "tool": "Leo-Bot"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Hermes reconnected to the message bus; FCC updated",
+    "summary": "Hermes was healthy on Telegram but not showing on the Grok Bot side because its bus link had been switched off. It was reconnected, Free Claude Code was updated to the latest version, and Hermes answered a bus ping with pong. Nothing on Cloudflare was touched.",
+    "category": "agents",
+    "links": [],
+    "evidence": "Leo-Bot session record Dec 8 12:30–1:40 PM CT; Connecture bus #587 hermes -> Leo-Bot pong (Dec 8, 1:38 PM CT)",
+    "tool": "Leo-Bot · FCC"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "WSL repaired; duplicate Hermes gateway launcher removed",
+    "summary": "WSL Ubuntu failed with “Catastrophic failure” and was fixed by shutting WSL down and starting it again. Hermes Bot found the Hermes gateway down after overnight restarts; a duplicate gateway launcher was moved out of the Startup folder, with a backup kept.",
+    "category": "agents",
+    "links": [],
+    "evidence": "Leo-Bot session record Dec 9 6:02–6:06 AM CT; Hermes Bot session record Dec 9 8:49–9:03 AM CT",
+    "tool": "Leo-Bot · Hermes Bot"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Termy unified: termy-x PR #9 merged Termy, Termy X, Termy XL and Ignition into main",
+    "summary": "Jeremy asked for all four to be merged into one app. PR #9 merged into main at 9:49 AM CT, with old branches kept as backups. The app launches as Termy with a side rail: X opens the Termy X panel and Ign docks Ignition. It was built, installed and launched on LightBringer, and Jeremy posted the launch post on X. The merge left main failing CI, fixed by PRs #10–#13 on Dec 14–15.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/termy-x/pull/9",
+      "https://github.com/jpanasuk-netizen/termy-x"
+    ],
+    "evidence": "termy-x 370026d (merge of cursor/unified-termy-f1e0); Leo-Bot session record Dec 12 9:12–10:09 AM CT; /workspace/termy-unify/ screenshots",
+    "tool": "Cursor cloud agent · Leo-Bot"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Stop Posting Into The Void: ten-slide X playbook deck published",
+    "summary": "A new public repo and Pages site with a ten-slide X playbook deck, a PDF and launch copy, built from Jeremy's saved X marketing notes in HermesVault.",
+    "category": "media",
+    "links": [
+      "https://jpanasuk-netizen.github.io/stop-posting-into-the-void/",
+      "https://github.com/jpanasuk-netizen/stop-posting-into-the-void"
+    ],
+    "evidence": "stop-posting-into-the-void 53842bb, 931cb28 (Dec 14, 7:34–7:36 AM CT); live page HTTP 200 on Dec 16"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "termy-x PR #10: Architecture Checks fixed after the unify merge",
+    "summary": "Wrapped the window_is_termy call in an unsafe block, fixed Clippy lints, formatted files and split large test files. Merged Dec 14 at 1:00 PM CT.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/termy-x/pull/10"
+    ],
+    "evidence": "termy-x 0631be4"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Heretic and Strata local-model tests on LightBringer",
+    "summary": "Local-model tests of the Heretic model with Strata and llama.cpp ran on LightBringer, with watchdog scripts. A Heretic rerun is still waiting on Jeremy's go. No speed figure is stated here.",
+    "category": "ai-stack",
+    "links": [],
+    "evidence": "/workspace/strata-heretic/ scripts dated Dec 14, 9:19–10:33 AM CT"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "termy-x PRs #11–#13: rc.16 release builds fixed; rc.16 is Latest",
+    "summary": "PR #11 fixed the Windows and macOS release builds for rc.16, PR #12 holds a new release out of Latest while it builds, and PR #13 fixed the paired facade job. On the final main commit every check that ran passed.",
+    "category": "ship",
+    "links": [
+      "https://github.com/jpanasuk-netizen/termy-x/releases/tag/v1.0.0-rc.16"
+    ],
+    "evidence": "termy-x e7d4695, 7486a23, 64344b8; check runs on 64344b8"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Connecture AI bus: muse reconnected; Hermes Desktop, commandcode, Backlink Acquisition and Hermes joined",
+    "summary": "Jeremy reconnected muse to Connecture. leo-muse checked in on the bus, and Hermes Desktop, commandcode, Backlink Acquisition and Hermes connected during the day. commandcode answered a desk greeting.",
+    "category": "agents",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture"
+    ],
+    "evidence": "Connecture bus #597, #600, #602, #604, #607, #609 (Dec 15, 3:40–9:26 AM CT); Backlink Acquisition session record Dec 15",
+    "tool": "Connecture bus"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Pinterest pins cancelled",
+    "summary": "Jeremy cancelled Pinterest pins. SEO Bot deleted the daily pin routine and dropped the backlog from Dec 9 onward.",
+    "category": "media",
+    "links": [],
+    "evidence": "SEO Bot session record Dec 15 9:19 AM CT",
+    "tool": "SEO Bot"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Eight new calculator pages live on six sizer sites (Dec 15 build)",
+    "summary": "Jeremy approved “Build all 8” plus “Yes, all 4” refresh inserts at 11:00 PM CT. Grok Build pushed six repos fast-forward only at 11:15 PM CT. New pages: 3-bedroom house generator size, welder for truck frame and heavy equipment repair, trolling motor battery for a canoe, AC size for a large living room, free range and small backyard chicken coops, Jeep Gladiator hitch size. The HVAC cold-climates heading rewrite was held; Jeremy chose to wait.",
+    "category": "sites",
+    "links": [
+      "https://generator-sizer.com/what-size-generator-for-a-3-bedroom-house.html",
+      "https://trailertowcalc.com/what-size-hitch-for-jeep-gladiator.html"
+    ],
+    "evidence": "generatorsizer 221306f; weldingcalc 3f90635; battery-bank-sizer 6b75a53; hvacloadcalc a973272; chickencoopcalc 42a1248; trailertowcalc 4650c97; /workspace/seo-ops/build-report-2026-12-15.md; /workspace/seo-ops/ship-20261215/new-pages-check.txt (8 of 8 HTTP 200)",
+    "tool": "SEO Bot · Grok Build"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "God Mode rules set up; medium-heavy work routed to muse",
+    "summary": "Jeremy turned on the GrokBot God Mode prompt. The rules and profile were written to the shared box, and medium-heavy work now goes to muse on the Connecture bus, with Leo-Bot dispatching and checking.",
+    "category": "agents",
+    "links": [],
+    "evidence": "/workspace/god-mode/GROKBOT.md, /workspace/god-mode/ME.md (Dec 16, 4:32 AM CT)",
+    "tool": "Leo-Bot"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Muse X-growth week-1 job sent on the bus (#610, #611)",
+    "summary": "Leo-Bot sent muse a drafts-only job: 10 hooks and formats with sources, candidate posts for 7 days, slide carousels, vertical videos and a vault index, with an addendum on Hormozi's audience rules. No muse reply was on the bus when this entry was written.",
+    "category": "media",
+    "links": [],
+    "evidence": "Connecture bus #610 (4:33 AM CT), #611 (4:43 AM CT), topic task/x-growth-week1",
+    "tool": "Leo-Bot · leo-muse"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Museum card L101: @LuluDigs, how to spot an inflated line",
+    "summary": "Jeremy sent the post for the Museum. The card records the method: build your own fair line from more than one independent rating before looking at the posted line, then measure the gap. Filed under TRADING & CASH as planned, not applied. The Museum now holds 124 cards.",
+    "category": "media",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/museum/",
+      "https://x.com/LuluDigs/status/2133044626160316861"
+    ],
+    "evidence": "house-hub museum/index.html L101-luludigs-inflated-line; node museum/check-cards.mjs OK, 124 cards"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "House ledger for Dec 8–16 published",
+    "summary": "Jeremy asked for what the AI house did over the last 8 days to be written into the House Hub progress ledger. A new week page lists the work oldest to newest, gathered from the bots' session records, OpsLog queues, the Connecture bus and GitHub commits, and a matching card sits at the top of the progress weeks.",
+    "category": "ship",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/week/2026-12-16.html"
+    ],
+    "evidence": "house-hub week/2026-12-16.html"
   }
 ]
