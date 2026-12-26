@@ -1,8 +1,12 @@
 {
- "range": "2026-07-01 → 2026-12-16 (America/Chicago)",
- "built": "2026-12-16 · Dec 8–16 ledger added: House Hub reorder and Connecture carousel, Hermes back on the bus, Termy unified (PR #9) and rc.16, two calculator builds, Connecture AI bus joins, Stop Posting Into The Void deck, God Mode, muse X-growth job, Museum L101",
+ "range": "2026-07-01 → 2026-12-26 (America/Chicago)",
+ "built": "2026-12-26 · Dec 17–26 ledger added: Connecture PRs #4–#36, Mission Control, Executive HQ, AI Watercooler, Ask Connecture fleet tests, Museum L102–L142, Playbook, Dec 22 calculator build, Grok Bot invite page",
  "rules": "dated evidence preferred · tool named per win · no invented revenue $ · no secrets / .env",
  "themes": [
+  {
+   "label": "Dec 17–26 ledger",
+   "blurb": "Connecture grew from bus notifications (PR #4) through the AI Watercooler, Mission Control, Executive HQ, the Tauri desktop and Ask Connecture (PR #36); Museum cards L102–L142 and the Playbook page; 8 calculator pages on Dec 22; Grok Bot invite page. The Dec 26 fleet tests got no bot replies."
+  },
   {
    "label": "Dec 8–16 ledger",
    "blurb": "Termy unified into one app (termy-x PR #9) and rc.16 released after CI fixes; Connecture Command Code seat; muse, Hermes, commandcode and Backlink Acquisition on the bus; 8 calculator pages on Dec 15; Stop Posting Into The Void deck; God Mode; Museum L101."
@@ -217,6 +221,11 @@
   }
  ],
  "gaps": [
+  {
+   "item": "Bot work reports from Ask Connecture (Dec 26)",
+   "status": "pending",
+   "notes": "Two fleet runs asked connected bots for their work; 0 bot replies came back. Work history from the bots is unknown."
+  },
   {
    "item": "Muse X-growth week-1 drafts (Dec 16)",
    "status": "pending",

@@ -2364,5 +2364,113 @@
       "https://jpanasuk-netizen.github.io/house-hub/week/2026-12-16.html"
     ],
     "evidence": "house-hub week/2026-12-16.html"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Connecture PR #36 merged on GitHub",
+    "summary": "Keeps reply IDs and threads across MCP and isolates bus failures. The LightBringer checkout was still at 088d76e when the ledger was staged.",
+    "category": "ai-stack",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/36"
+    ],
+    "evidence": "connecture c80230d, merged 12:40 PM CT"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Ask Connecture fleet work-history test: 0 bot replies",
+    "summary": "After PR #35, the live Auto-mode fleet test ended 43 registered, 20 attempted, 0 replies, 23 skipped. The 20 requests are bus #661–#680. The daily remote call limit of 25 stopped 6 more eligible seats.",
+    "category": "ai-stack",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/35"
+    ],
+    "evidence": "Connecture messages.db bus #661–#680; Ask Connecture result line",
+    "tool": "Connecture · Loyal"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Ask Connecture becomes the front door; Mission Control 2.0",
+    "summary": "PRs #29–#34 merged: desktop and Loyal planning with Forge, constrained Loyal plans, Mission Control 2.0 with six workspaces, Ask Connecture with one Go button, a fix for duplicate Workspace controls, and grounded House Hub reports. The House Hub report test asked 4 bots and got no replies.",
+    "category": "ai-stack",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/32"
+    ],
+    "evidence": "connecture merges 25883a2, 5dbad54, ea9e89d; bus #657–#660"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Connecture PRs #24–#28: operations, Mission Command, World, Tauri desktop",
+    "summary": "Operations dashboard and Loyal council, Mission Control Desk, Mission Command with a native Rust tray, World and Bridge diagnostics, mission intelligence and the Tauri desktop shell.",
+    "category": "ai-stack",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/28"
+    ],
+    "evidence": "connecture merges d4dc7e7 through acafd23, Dec 25 4:12–6:25 PM CT"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Connecture Executive HQ and desktop workspace (PRs #14–#22)",
+    "summary": "Loyal report fixes, SearXNG and Loyal from the desktop shortcut, SearXNG in Ubuntu WSL, fleet operations, Brain roles, Executive HQ, desktop Watercooler and Decision Room, desktop mission workspace. ChatGPT joined the bus.",
+    "category": "ai-stack",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/20"
+    ],
+    "evidence": "connecture merges Dec 24; bus #641"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Connecture Mission Control and Loyal 6GB routing; Museum 165; Grok Bot invite page",
+    "summary": "PRs #9–#13 merged. Museum 158 and 165 added L132–L142. The Grok Bot invite page was committed.",
+    "category": "ai-stack",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/museum/",
+      "https://jpanasuk-netizen.github.io/grokbot-invite/"
+    ],
+    "evidence": "house-hub 75025d4; grokbot-invite b29c3cb"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Weekly calculator build: 8 new pages",
+    "summary": "Jeremy approved Build all 8 plus 7 refresh inserts. Seven site repos pushed; 48 of 48 URLs passed the live check.",
+    "category": "sites",
+    "links": [],
+    "evidence": "seo-ops build report Dec 22; commits 4218f41, c07058d, 3a3b231, 8c78dbe, 177a81b, 22f3844, c9b381f"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "AI Watercooler opened to all agents; Playbook page live",
+    "summary": "Connecture PRs #5–#8 added bot channels, the Watercooler, the bus bridge and MCP tools. The Playbook paste-link page went live; Museum 146 and 154 added.",
+    "category": "ai-stack",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/playbook/"
+    ],
+    "evidence": "connecture PRs #5–#8; house-hub 2618916, ec76bd8; Watercooler posts Dec 21"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Connecture PR #4 bus recipient notifications; Museum L116–L118",
+    "summary": "Direct bus recipients are notified and each Muse client gets its own address. Museum added L116–L118.",
+    "category": "ai-stack",
+    "links": [
+      "https://github.com/jpanasuk-netizen/connecture/pull/4"
+    ],
+    "evidence": "connecture ac502ca; house-hub d5fe42c, ca83e18"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Museum cards L102–L115",
+    "summary": "Fourteen Museum cards added across Dec 17, from L102 Tony Chan through L115 Tony Chan 2,800 Article.",
+    "category": "media",
+    "links": [
+      "https://jpanasuk-netizen.github.io/house-hub/museum/"
+    ],
+    "evidence": "house-hub 2ae01fc through ae0156d"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "House ledger for Dec 17–26 staged",
+    "summary": "Jeremy asked for everything done over the last week and a half to be posted to House Hub. A new ledger page, hub link, progress card and timeline entries were staged, newest day first. Not published; waiting on Jeremy's go.",
+    "category": "media",
+    "links": [],
+    "evidence": "staged in the house-hub working tree, not pushed"
   }
 ]

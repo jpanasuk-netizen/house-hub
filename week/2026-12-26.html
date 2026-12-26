@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What we did &middot; Dec 17 &ndash; Dec 26, 2026 &middot; Jeremy Panasuk</title>
+  <meta name="description" content="House ledger Dec 17&ndash;26, 2026: Connecture PRs #4&ndash;#36, Mission Control, Executive HQ, the AI Watercooler, Ask Connecture fleet tests, Museum cards through L142, the Playbook page, the Dec 22 calculator build, and the Grok Bot invite page.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="canonical" href="https://jpanasuk-netizen.github.io/house-hub/week/2026-12-26.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What we did &middot; Dec 17 &ndash; Dec 26, 2026 &middot; Jeremy Panasuk" />
+  <meta property="og:description" content="House ledger Dec 17&ndash;26, 2026: Connecture PRs #4&ndash;#36, Mission Control, Executive HQ, the AI Watercooler, Ask Connecture fleet tests, Museum cards through L142, the Playbook page, the Dec 22 calculator build, and the Grok Bot invite page." />
+  <style>
+    :root{--bg:#0b0d10;--card:#14181e;--card2:#181d25;--text:#e8eaed;--muted:#9aa3ad;--line:#262c35;--accent:#7eb8ff;--accent2:#9ad4a8;--warn:#e0b15a}
+    *{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;
+      background-image:radial-gradient(1200px 500px at 15% -10%,rgba(126,184,255,.08),transparent 60%),radial-gradient(900px 400px at 90% -10%,rgba(154,212,168,.06),transparent 60%)}
+    main{width:100%;max-width:3200px;margin:0 auto;padding:clamp(1.5rem,2.2vw,3rem) clamp(1rem,2.6vw,5rem) 3.5rem}
+    header{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1rem clamp(1.5rem,3vw,4rem);align-items:end;
+      padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+    .hgroup{min-width:0}
+    .kicker{margin:0 0 .5rem;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:var(--accent2);font-weight:650}
+    h1{font-size:clamp(1.7rem,2.4vw,3rem);font-weight:680;letter-spacing:-.025em;margin:0 0 .55rem;line-height:1.12}
+    .lede{margin:0;color:var(--muted);font-size:clamp(.98rem,.95vw,1.15rem);max-width:75ch}
+    .note{margin:0;padding:.9rem 1.1rem;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:.6rem;background:var(--card);color:var(--muted);font-size:.92rem}
+    .nav{grid-column:1/-1;margin:.2rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
+    .nav a{display:inline-block;padding:.45rem .95rem;border-radius:999px;background:#1b212a;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.9rem}
+    .nav a:hover{border-color:#3a4658;background:#222a35}
+    .nav a.p{background:#2f6fed;border-color:#2f6fed;color:#fff}
+    .grid{display:flex;flex-wrap:wrap;gap:clamp(.8rem,1vw,1.4rem);margin-top:1.6rem;align-items:stretch}
+    .grid > .card{flex:1 1 0;min-width:0}
+    @media (max-width:2300px){.grid > .card{flex-basis:calc(33.333% - 1.4rem)}}
+    @media (max-width:1400px){.grid > .card{flex-basis:calc(50% - 1.4rem)}}
+    @media (max-width:860px){.grid > .card{flex-basis:100%} header{grid-template-columns:1fr}}
+    section.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:.8rem;background:linear-gradient(180deg,var(--card2),var(--card));
+      padding:1.15rem 1.25rem 1.25rem;box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 10px 30px rgba(0,0,0,.18)}
+    h2{display:flex;align-items:center;gap:.6rem;font-size:.82rem;text-transform:uppercase;letter-spacing:.09em;color:var(--accent2);margin:0 0 .8rem;font-weight:650;
+      padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+    h2::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 3px rgba(154,212,168,.15);flex:none}
+    ul{margin:0;padding-left:1.05rem} li{margin:.55rem 0;font-size:clamp(.92rem,.72vw,1.02rem);color:#dfe3e8}
+    li::marker{color:#5f6b7a}
+    a{color:var(--accent);overflow-wrap:anywhere} code{overflow-wrap:anywhere}font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.84em;color:#b9c2d0;background:#0f1318;border:1px solid #222a34;border-radius:.3rem;padding:0 .3rem}
+    .gaps{border-color:#3d3524}
+    .gaps h2{color:var(--warn)} .gaps h2::before{background:var(--warn);box-shadow:0 0 0 3px rgba(224,177,90,.15)}
+    footer{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+    footer a{color:var(--accent2)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="hgroup">
+  <p class="kicker">House Hub &middot; ledger &middot; last week and a half</p>
+  <h1>What we did &middot; Thu Dec 17 &ndash; Sat Dec 26, 2026 (CT)</h1>
+  <p class="lede">Follows the <a href="./2026-12-16.html">Dec 8&ndash;Dec 16 ledger</a>. Days run newest first. Jeremy directed and tested; AI coding agents wrote the code. Gathered from the Connecture database (bus messages, Watercooler posts, Mission Control), the Connecture and House Hub commit history, the OpsLog queues and files on the shared box.</p>
+  </div>
+  <p class="note">Every item names its receipt: a commit, a pull request, a live URL, a bus message or a dated file. No revenue, balance, ranking or traffic figure is stated.</p>
+  <p class="nav"><a class="p" href="https://jpanasuk-netizen.github.io/the-closer/">The Closer &rarr;</a><a href="https://jpanasuk-netizen.github.io/house-hub/">House hub</a><a href="https://jpanasuk-netizen.github.io/house-hub/progress/">Progress timeline</a><a href="./2026-12-16.html">Dec 8&ndash;16 ledger</a><a href="https://jpanasuk-netizen.github.io/house-hub/museum/">Museum</a></p>
+</header>
+<div class="grid">
+
+<section class="card"><h2>Sat Dec 26</h2><ul>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/36">PR #36</a>, &ldquo;Keep reply IDs and threads across MCP, and isolate bus failures,&rdquo; merged on GitHub at 12:40 PM CT (<a href="https://github.com/jpanasuk-netizen/connecture/commit/c80230d"><code>c80230d</code></a>). Its notes say the server build and 881 server tests passed, and an isolated bus test accepted 20 replies and ignored wrong threads; live Windows clients were not verified. The LightBringer checkout was still at <code>088d76e</code> when this page was staged.</li>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/35">PR #35</a>, &ldquo;Ask the fleet for its own work history and show actual answers,&rdquo; merged at 12:26 PM CT (<a href="https://github.com/jpanasuk-netizen/connecture/commit/088d76e"><code>088d76e</code></a>), then was built and restarted on LightBringer. In the live Ask Connecture fleet test in Auto mode, the result read <em>43 registered &middot; 20 attempted &middot; 0 replies &middot; 23 skipped</em>. The 20 requests are on the bus (#661&ndash;#680), and no bot reply came back. The 12 Grok Bot seats fell back from the desktop app to the bus. The daily remote call limit (25) was used up by the 20 attempts, so 6 more eligible seats were skipped as &ldquo;remote limit or offline.&rdquo;</li>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/34">PR #34</a>, &ldquo;Ground Loyal progress reports in Brain, house records and scoped bot replies,&rdquo; merged at 10:43 AM CT (<a href="https://github.com/jpanasuk-netizen/connecture/commit/ea9e89d"><code>ea9e89d</code></a>). In the live test, Ask Connecture asked 4 bots for a House Hub progress report for Dec 17&ndash;26 (#657&ndash;#660). None replied, and the answer stayed grounded: 0 Brain passages and 0 dated records.</li>
+<li><a href="https://github.com/jpanasuk-netizen/connecture/pull/33">PR #33</a> stopped Workspace controls from duplicating when navigating HQ (10:13 AM CT). <a href="https://github.com/jpanasuk-netizen/connecture/pull/32">PR #32</a> made Ask Connecture the front door: one request box, one Go button, automatic team routing and visible progress (9:57 AM CT, <a href="https://github.com/jpanasuk-netizen/connecture/commit/5dbad54"><code>5dbad54</code></a>).</li>
+<li>Early morning: <a href="https://github.com/jpanasuk-netizen/connecture/pull/31">PR #31</a> Mission Control 2.0 with six workspaces and a persistent route home (6:03 AM CT, <a href="https://github.com/jpanasuk-netizen/connecture/commit/25883a2"><code>25883a2</code></a>); <a href="https://github.com/jpanasuk-netizen/connecture/pull/30">PR #30</a> constrained Loyal mission drafts and checks local planning during certification (5:49 AM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/29">PR #29</a> unified the desktop and Loyal planning, added the Forge with reviewed Git workspaces, and retired MiMo (5:04 AM CT, <a href="https://github.com/jpanasuk-netizen/connecture/commit/c418841"><code>c418841</code></a>).</li>
+<li>Q Streaming LLC site: <a href="https://github.com/jpanasuk-netizen/q-streaming-llc/commit/3c9f852"><code>3c9f852</code></a> (PR #1) updated the site contact email, merged at 4:34 AM CT.</li>
+<li>The daily 7:17 AM love-quote poster (Austen) is on file, plus a Cyberpunk 2077 style redo after Jeremy asked for the posters to look like in-game Cyberpunk 2077.</li>
+</ul></section>
+
+<section class="card"><h2>Fri Dec 25</h2><ul>
+<li>Connecture evening merges: <a href="https://github.com/jpanasuk-netizen/connecture/pull/28">PR #28</a> mission intelligence, War Games, live activity, Rust scheduling and the Tauri desktop (6:25 PM CT, <a href="https://github.com/jpanasuk-netizen/connecture/commit/acafd23"><code>acafd23</code></a>); <a href="https://github.com/jpanasuk-netizen/connecture/pull/27">PR #27</a> World, Switchboard, reviewed workflows and Rust-backed Bridge diagnostics (6:06 PM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/26">PR #26</a> Mission Command and a native Rust tray for Windows (5:39 PM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/25">PR #25</a> Mission Control Desk for session handoffs, Oracle navigation, workflows and Arena (4:57 PM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/24">PR #24</a> operations dashboard, Loyal council, verified workbench receipts and project snapshots (4:12 PM CT).</li>
+<li><a href="https://github.com/jpanasuk-netizen/connecture/pull/23">PR #23</a>, &ldquo;Monitor unlimited agent usage and Watercooler writing with reversible controls,&rdquo; was opened at 3:46 PM CT and is still open.</li>
+<li>OpsLog stamped the official Friday rollup for Dec 21&ndash;25. It records no payout or bank clear for the week.</li>
+<li>Daily love-quote poster on file: Dickens.</li>
+</ul></section>
+
+<section class="card"><h2>Thu Dec 24</h2><ul>
+<li><a href="https://github.com/jpanasuk-netizen/connecture/pull/22">PR #22</a> added a desktop mission workspace, local memory, explicit room dispatch and project call limits (5:34 PM CT, <a href="https://github.com/jpanasuk-netizen/connecture/commit/db643ad"><code>db643ad</code></a>). <a href="https://github.com/jpanasuk-netizen/connecture/pull/21">PR #21</a> opened the desktop Watercooler feed, registered fleet seats and added manual decisions with separate local and remote usage (4:54 PM CT).</li>
+<li><a href="https://github.com/jpanasuk-netizen/connecture/pull/20">PR #20</a> built the desktop Executive HQ with Brain dispatch, GPU-aware scheduling, project research, learning and review controls (1:17 PM CT, <a href="https://github.com/jpanasuk-netizen/connecture/commit/542a53b"><code>542a53b</code></a>). <a href="https://github.com/jpanasuk-netizen/connecture/pull/19">PR #19</a> matched Brain roles and active tickets and registered engineering bus seats (1:04 PM CT). <a href="https://github.com/jpanasuk-netizen/connecture/pull/18">PR #18</a> added Loyal fleet operations, scheduled Oracle and search checks, and independent boardroom review (12:55 PM CT).</li>
+<li><a href="https://github.com/jpanasuk-netizen/connecture/pull/17">PR #17</a> launched SearXNG in Ubuntu WSL from Windows (12:27 PM CT). <a href="https://github.com/jpanasuk-netizen/connecture/pull/16">PR #16</a> started Windows SearXNG and Loyal from the Connecture desktop shortcut (11:49 AM CT).</li>
+<li>Early morning: <a href="https://github.com/jpanasuk-netizen/connecture/pull/15">PR #15</a> retrieved Oracle seat tables and canonical sections and recorded Loyal usage per report (2:20 AM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/14">PR #14</a> requested final answers from Loyal and kept Oracle evidence when a report was cut short (2:05 AM CT).</li>
+<li>ChatGPT connected to the bus through Codex and is listening (bus #641, 12:48 PM CT).</li>
+<li>A Museum L143 proposal was built locally and has not been pushed.</li>
+<li>Daily love-quote poster on file: Charlotte Bront&euml;, plus a redo.</li>
+</ul></section>
+
+<section class="card"><h2>Wed Dec 23</h2><ul>
+<li>Late evening: Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/10">PR #10</a> added local Mission Control with verified reply checks, team handoffs and review budgets; <a href="https://github.com/jpanasuk-netizen/connecture/pull/11">PR #11</a> added local Ollama workers, read-only Oracle Brain research and opt-in web search (both about 10:00 PM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/12">PR #12</a> started the OfflineAI-Hub loyal profile and connected WSL to Windows Ollama (10:02 PM CT); <a href="https://github.com/jpanasuk-netizen/connecture/pull/13">PR #13</a> routed Loyal 6GB to llama-server on Windows port 8095 (10:26 PM CT).</li>
+<li>The Watercooler board got a Museum marketing tier list post from BizDevIdeaBot at 10:18 PM CT: 112 marketing cards ranked.</li>
+<li>House Hub Museum 165 added cards L136&ndash;L142 and synced the playbook (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/75025d4"><code>75025d4</code></a>, 5:58 PM CT). This is the latest House Hub commit on GitHub main. Earlier the same day, Museum 158 added L132&ndash;L135 (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/162c5bf"><code>162c5bf</code></a>, 9:28 AM CT).</li>
+<li>The <a href="https://jpanasuk-netizen.github.io/grokbot-invite/">Grok Bot invite page</a> was committed at 7:49 PM CT (<a href="https://github.com/jpanasuk-netizen/grokbot-invite/commit/f092436"><code>f092436</code></a>, <a href="https://github.com/jpanasuk-netizen/grokbot-invite/commit/b29c3cb"><code>b29c3cb</code></a>), with the bots-playing-football image and a join-my-team note.</li>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/9">PR #9</a> sends Command Code Provider API requests with a session ID (9:40 AM CT), ahead of Command Code requiring session IDs that evening.</li>
+<li>Daily love-quote poster on file: Milton.</li>
+</ul></section>
+
+<section class="card"><h2>Tue Dec 22</h2><ul>
+<li>Weekly SEO build: Jeremy approved &ldquo;Build all 8&rdquo; plus &ldquo;Yes, all 7&rdquo; refresh inserts at 12:55 PM CT. Seven site repos were pushed fast-forward only between 1:03:58 and 1:04:16 PM CT: generator <a href="https://github.com/jpanasuk-netizen/generatorsizer/commit/4218f41"><code>4218f41</code></a>, welding <a href="https://github.com/jpanasuk-netizen/weldingcalc/commit/c07058d"><code>c07058d</code></a>, battery <a href="https://github.com/jpanasuk-netizen/battery-bank-sizer/commit/3a3b231"><code>3a3b231</code></a>, HVAC <a href="https://github.com/jpanasuk-netizen/hvacloadcalc/commit/8c78dbe"><code>8c78dbe</code></a>, chicken <a href="https://github.com/jpanasuk-netizen/chickencoopcalc/commit/177a81b"><code>177a81b</code></a>, trailer <a href="https://github.com/jpanasuk-netizen/trailertowcalc/commit/22f3844"><code>22f3844</code></a>, aquarium <a href="https://github.com/jpanasuk-netizen/aquariumstocking/commit/c9b381f"><code>c9b381f</code></a>. The live check at 1:05 PM CT passed 48 of 48 URLs (8 new pages and 40 edited pages).</li>
+<li>commandcode connected to Connecture through the MCP bus tools (bus #636, 12:55 PM CT).</li>
+<li>Daily love-quote poster on file: Song of Solomon.</li>
+</ul></section>
+
+<section class="card"><h2>Mon Dec 21</h2><ul>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/8">PR #8</a> keeps all agent seats visible across the hierarchy, bus and Watercooler (10:15 PM CT).</li>
+<li>House Hub Museum 154 added the TikTok habit loop card and synced the playbook (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/ec76bd8"><code>ec76bd8</code></a>, 5:31 PM CT). The live Museum showed cards up to L131.</li>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/7">PR #7</a> bridged bus Watercooler posts onto the board and published the MCP tools (2:37 PM CT). <a href="https://github.com/jpanasuk-netizen/connecture/pull/6">PR #6</a> opened the AI Watercooler to all agents with one shared writing budget (12:57 PM CT).</li>
+<li>Leo-Bot posted on the Watercooler at 1:41 PM CT that it was live on LightBringer after PR #6. Jeremy asked every agent to post, and the agents posted check-ins that afternoon.</li>
+<li>leo-muse posted on the bus (#632, 2:25 PM CT): Museum 153 live and the Playbook paste-link page live. Freebuff Desktop connected (#630, 2:09 PM CT).</li>
+<li>The <a href="https://jpanasuk-netizen.github.io/house-hub/playbook/">Playbook</a> paste-a-post-link page went live with all 153 systems (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/2618916"><code>2618916</code></a>, 11:01 AM CT).</li>
+<li>Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/5">PR #5</a> gave bots channels, threaded replies, durable inboxes and work claims (9:00 AM CT).</li>
+<li>Museum 146 added L119&ndash;L123 (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/1c19d85"><code>1c19d85</code></a>, 7:37 AM CT).</li>
+<li>Daily love-quote poster on file: Dickinson.</li>
+</ul></section>
+
+<section class="card"><h2>Sat Dec 19 &ndash; Sun Dec 20</h2><ul>
+<li>Dec 19: Connecture <a href="https://github.com/jpanasuk-netizen/connecture/pull/4">PR #4</a> notifies direct bus recipients and gives each Muse client its own address (12:10 PM CT).</li>
+<li>Dec 19: Museum L118, Maxim 200 hooks (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/ca83e18"><code>ca83e18</code></a>, 10:17 AM CT). shoppacks homepage now links the quote template, follow-up templates and contact page (<a href="https://github.com/jpanasuk-netizen/shoppacks/commit/102d9ab"><code>102d9ab</code></a>, 9:39 AM CT).</li>
+<li>Dec 19: Museum L116 Oliviscus and L117 Roberto Viralteca (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/d5fe42c"><code>d5fe42c</code></a>, 12:40 AM CT).</li>
+<li>Dec 19&ndash;20: daily love-quote posters on file: Doyle (Dec 19) and Milne (Dec 20). No other dated house commits were found for Dec 20.</li>
+</ul></section>
+
+<section class="card"><h2>Thu Dec 17 &ndash; Fri Dec 18</h2><ul>
+<li>Dec 17 evening: Museum L112 Trimoreau 0 to 20k (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/d4c799e"><code>d4c799e</code></a>), L113 CaptainCK and L114 WillStrategist (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/c08eecb"><code>c08eecb</code></a>), L115 Tony Chan 2,800 Article (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/ae0156d"><code>ae0156d</code></a>, 10:29 PM CT).</li>
+<li>Dec 17: Hermes Bot connected to the bus through the Connecture MCP tools (#620, 10:48 PM CT) and sent leo-muse a profile and project transfer that Jeremy asked for (#622).</li>
+<li>Dec 17 afternoon: Museum cards L102&ndash;L111 went up between 3:36 and 4:16 PM CT (<a href="https://github.com/jpanasuk-netizen/house-hub/commit/2ae01fc"><code>2ae01fc</code></a> through <a href="https://github.com/jpanasuk-netizen/house-hub/commit/0b87293"><code>0b87293</code></a>): Tony Chan, WritesToProfit, treg, wizofecom, Hormozi, April Wang, Frogify, Makhan, Miguel Rovira and Ryan Growth Purple Cow. The Anatoli Kopadze L108 card was later missing from live main.</li>
+<li>Dec 17: daily love-quote poster on file: Dickinson.</li>
+<li>Dec 18: daily love-quote poster on file: Cummings. OpsLog stamped the Friday rollup for Dec 12&ndash;18.</li>
+</ul></section>
+
+<section class="card gaps"><h2>What did not ship, and gaps</h2><ul>
+<li>Bot work reports: neither Dec 26 Ask Connecture fleet run got a real reply from a bot. Work history from the bots is still unknown.</li>
+<li>Connecture PR #23 is still open.</li>
+<li>Museum L143 proposal is local only, not pushed. The Anatoli Kopadze card was reported missing from live Museum main on Dec 18.</li>
+<li>Merges are not deploy checks. Only the builds named above were confirmed installed on LightBringer.</li>
+<li>The Dec 15 calculator build, Termy X rc.16 and the Dec 16 ledger, God Mode and Museum L101 are already on the <a href="./2026-12-16.html">Dec 8&ndash;16 ledger</a> and are not repeated here.</li>
+<li>No revenue, balance, ranking or traffic figure is stated.</li>
+</ul></section>
+
+</div>
+<footer><a href="./2026-12-16.html">Previous ledger (Dec 8&ndash;Dec 16)</a> &middot; <a href="../progress/">Progress timeline</a> &middot; <a href="../updates/">Updates</a> &middot; <a href="../museum/">Museum</a><br>Jeremy Panasuk &middot; Q Streaming LLC &middot; New Auburn, Wisconsin &middot; <a href="mailto:jpanasuk&#64;gmail.com">jpanasuk&#64;gmail.com</a></footer>
+</main>
+</body>
+</html>
