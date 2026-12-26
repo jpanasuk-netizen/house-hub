@@ -54,3 +54,11 @@ footer a{color:var(--accent)}
 .empty{color:var(--muted);font-size:13px;margin-top:14px}
 button.chip{background:transparent;cursor:pointer;font-family:inherit}
 button.chip.active{border-color:var(--accent);color:var(--accent)}
+
+/* L147 exhibit block inside the card modal (only cards with exhibit/images) */
+.exhibit { margin: 14px 0 4px; }
+.exhibit .btn { display: inline-block; margin-bottom: 10px; }
+.exhibit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.exhibit-grid a { display: block; border: 1px solid rgba(246,196,83,.45); background: #0b0a0e; }
+.exhibit-grid img { display: block; width: 100%; height: auto; }
+@media (max-width: 720px) { .exhibit-grid { grid-template-columns: 1fr; } }
