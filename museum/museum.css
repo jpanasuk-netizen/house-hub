@@ -62,3 +62,11 @@ button.chip.active{border-color:var(--accent);color:var(--accent)}
 .exhibit-grid a { display: block; border: 1px solid rgba(246,196,83,.45); background: #0b0a0e; }
 .exhibit-grid img { display: block; width: 100%; height: auto; }
 @media (max-width: 720px) { .exhibit-grid { grid-template-columns: 1fr; } }
+
+/* best-of excerpt + source plates (2027-01-02) */
+.bestof{margin:6px 0 2px;padding:10px 12px 10px 32px;max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:#0f1319;font-size:12.5px;line-height:1.5;color:var(--ink)}
+.bestof li{margin:2px 0}
+.bestof-hint{color:var(--muted);font-size:10px;letter-spacing:.06em;font-weight:400}
+.meta a{color:var(--accent)}
+.plaque .pplate{margin:-2px -2px 8px;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#0b0a0e;aspect-ratio:16/9}
+.plaque .pplate img{display:block;width:100%;height:100%;object-fit:cover}

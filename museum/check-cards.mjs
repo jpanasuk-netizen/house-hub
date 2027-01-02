@@ -48,6 +48,26 @@ for (const c of cards) {
   if (c.status && !['steal', 'park'].includes(c.status)) warnings.push(`${at}: unknown status "${c.status}"`);
 }
 
+
+// best_of (top lines of the source) and images (plates) are optional, but checked when present.
+for (const c of cards) {
+  const at = c.uid || c.title || '(card)';
+  if (c.best_of !== undefined) {
+    if (!Array.isArray(c.best_of)) fail(`${at}: best_of must be an array`);
+    else {
+      if (c.best_of.length > 40) fail(`${at}: best_of has ${c.best_of.length} lines (max 40)`);
+      if (c.best_of.some((x) => typeof x !== 'string' || !x.trim())) fail(`${at}: best_of has an empty or non-string line`);
+    }
+  }
+  if (c.images !== undefined) {
+    if (!Array.isArray(c.images)) fail(`${at}: images must be an array`);
+    else c.images.forEach((im, i) => {
+      if (!im || typeof im.src !== 'string' || !im.src.trim()) fail(`${at}: images[${i}] needs a src`);
+      else if (!/^(https?:|data:)/.test(im.src) && !existsSync(join(here, im.src))) fail(`${at}: image missing on disk: ${im.src}`);
+    });
+  }
+}
+
 // "next" is editorial, not structural: report the gap without failing the gate.
 const noNext = cards.filter((c) => !String(c.next || '').trim()).map((c) => c.uid);
 if (noNext.length) {
@@ -102,6 +122,10 @@ for (const m of html.matchAll(/over (\d+) stolen-fire cards/g)) {
 
 const steal = cards.filter((c) => c.status === 'steal').length;
 console.log(`cards ${cards.length} · clusters ${clusters.length} · steal ${steal} · park ${cards.length - steal}`);
+const links = cards.filter((c) => /^https?:\/\//.test(String(c.source || ''))).length;
+const best = cards.filter((c) => Array.isArray(c.best_of) && c.best_of.length).length;
+const pics = cards.filter((c) => Array.isArray(c.images) && c.images.length).length;
+console.log(`source links (http): ${links}/${cards.length} · best_of: ${best} · cards with images: ${pics}`);
 for (const cl of clusters) console.log(`  ${(cl.title || cl.id).padEnd(18)} ${(cl.uids || []).length}`);
 for (const w of warnings) console.log('warn: ' + w);
 for (const e of errors) console.log('FAIL: ' + e);
